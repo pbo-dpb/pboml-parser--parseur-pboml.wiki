@@ -41,3 +41,9 @@ Les produits d'analyse du BDPB sont destinés à différents médias: le Web et 
 En plus de devoir répondre aux minimales prévues par le cadre législatif en matière d'accessibilité et de bilinguisme, nous nous efforçons d'aller au delà de ces normes lorsque possible. Par exemple, les versions Web des documents doivent être entièrement adapté à une consultation via un téléphone intelligent, tant en matière de responsivité (taille d'écran réduite) que de taille des fichiers en cas de connexion cellulaire limitée. Nous nous assurons également d'adopter les meilleures pratiques en matière de Web accessible et méta-données, et ce de façon systématique.
 
 Contrairement à une solution qui allierait un CMS doté d'un éditeur HTML WYSIWIG à un logiciel de traitement de texte, le langage PBOML et les outils lui étant associés ont été conçus de manière à produire des documents de la plus haute qualité en ne priorisant pas l'un de ces moyen de communication plutôt qu'un autre.
+
+### Contenu varié
+
+La nature du travail du BDPB impose une grande variété de contenus dans les documents publiés : texte riche, graphiques et tableaux sont légions.
+
+Quoi que le langage PBOML l'utilise abondamment dans ses tranches de texte, le recours à un langage de balisage simple (le Markdown, par exemple) comme seul support s'avère trop limitatif. Le recours à une structure prédéfinie s'avère également nécessaire par la contrainte énumérée plus tôt d'insertion et de lecture machine des données et méta-données dans les documents.
