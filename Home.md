@@ -1,4 +1,4 @@
-> :information_source: [Accédez au wiki en Français](https://github.com/pbo-dpb/pboml-parser--parseur-pboml/wiki/FR:-Accueil)
+> :information_source: [Français](https://github.com/pbo-dpb/pboml-parser--parseur-pboml/wiki/FR:-Accueil)
 
 ***
 
