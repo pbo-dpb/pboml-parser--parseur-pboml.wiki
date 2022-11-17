@@ -41,3 +41,9 @@ The OPBO's analysis products are intended for different media: web and print. Wh
 In addition to meeting the minimum requirements set by the legislative framework for accessibility and bilingualism, we strive to go beyond these standards whenever possible. For example, web-based versions of documents must be fully responsive (reduced screen size) and file size suitable for viewing on a smartphone with a limited cellular connection. We also make sure to adopt the industry's best practices in terms of accessible Web and metadata, and this in a systematic way.
 
 Unlike a solution that would combine the WYSIWIG HTML editor of a CMS with a word processor, PBOML and its associated tools have been designed to produce the highest quality documents by not prioritizing one of these communication mediums over another.
+
+### Varied content
+
+The nature of the OPBO's work imposes a great variety of content in the published documents: rich text, graphics and tables are legion.
+
+Although PBOML makes extensive use of it in its text slices, the use of a simple markup language (e.g. Markdown) as the only support is too limiting. The use of a predefined structure is also necessary because of the constraint listed earlier of inserting and machine-reading metadata in documents.
