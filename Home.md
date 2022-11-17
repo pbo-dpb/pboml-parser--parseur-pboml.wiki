@@ -5,4 +5,4 @@ Welcome to the PBOML wiki! This wiki is used to describe the PBOML language, a h
 ***
 
 ## About PBOML
-* [Why PBOML?](./EN: Why PBOML?)
+* [Why PBOML?](./EN:-Why-PBOML%3F)
