@@ -50,6 +50,11 @@ The `document` object contains the following keys:
 - **type**: a localized string object that should describe the document's type in a verbose way. For example, *Report* or *Analysis*.
 - **copyright**: a localized string object that will be inserted in the document's footer.
 
+### `slices`
+
+An array of content object (*slices*) that will be sequentially rendered in stack. This root object must always be present and must have at least one child, as it constitutes the meat of a PBOML document.
+
+Please refer to the slice specific document to learn more.
 
 ## Note on Localized String Object
 
