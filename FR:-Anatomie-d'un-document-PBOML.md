@@ -50,4 +50,14 @@ L'objet `document` contient les clés suivantes :
 - **type** : un objet texte localisé qui doit décrire le type du document de manière détaillée. Par exemple, *Rapport* ou *Analyse*.
 - **copyright** : un objet texte localisé qui sera inséré dans le pied de page du document.
 
+## Note sur les objets de texte localisé
 
+La nature intrinsèquement multilingue du PBOML implique que la plupart des variables présentant du texte doivent pouvoir être localisées. Pour cette raison, dans la documentation, nous utiliseront le type *objet texte localisé* pour décrire une variable texte déclinée en plusieurs langages.
+
+```yaml
+a_localized_string_object:
+  en: "English Text String"
+  fr: "Chaîne de texte en français"
+```
+
+Pour des raisons liées à la législation canadienne et au rôle du BDPB, les langues qui seront documentées ici sont l'anglais et le français (représentées par leur code ISO 639-1). Le langage PBOML permettrait toutefois d'utiliser d'autres langues en cas de besoin.
