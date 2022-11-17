@@ -33,3 +33,11 @@ Our experience with a permissive markup language, such as HTML, shows us that th
 For operational reasons, the production of the content must be done entirely without the use of specialized software. A browser and, potentially, a plain text editor are all that users need.
 
 This constraint excludes professional editing software from the outset.
+
+### Print and web
+
+The OPBO's analysis products are intended for different media: web and print. While most clients access these documents digitally, a print-ready version (practically speaking a PDF) must be produced for official tabling in Parliament.
+
+In addition to meeting the minimum requirements set by the legislative framework for accessibility and bilingualism, we strive to go beyond these standards whenever possible. For example, web-based versions of documents must be fully responsive (reduced screen size) and file size suitable for viewing on a smartphone with a limited cellular connection. We also make sure to adopt the industry's best practices in terms of accessible Web and metadata, and this in a systematic way.
+
+Unlike a solution that would combine the WYSIWIG HTML editor of a CMS with a word processor, PBOML and its associated tools have been designed to produce the highest quality documents by not prioritizing one of these communication mediums over another.
