@@ -42,7 +42,7 @@ The `pboml` object contains the following key:
 
 The root object `document` contains data about the content of the document. The `document` object and all its variables are optional.
 
-The `document` object contains the following key:
+The `document` object contains the following keys:
 
 - **id**: a document id. Will be client visible as part of the document's footer.
 - **release_date**: a document release date, ideally formatted as a valid ISO8601 datetime. Will be presented to the end user as part of the document's header.
