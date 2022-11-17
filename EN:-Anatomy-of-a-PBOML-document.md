@@ -57,8 +57,8 @@ The inherently multilingual nature of PBOML means that most variables with text 
 
 ```json
 {
-  en: "English String",
-  fr: "French Text String"
+  "en": "English String",
+  "fr": "French Text String"
 }
 ```
 
