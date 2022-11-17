@@ -22,7 +22,7 @@ PBOML stands in contrast to other alternative formats that are more difficult to
 
 ### Human and machine readable
 
-In many situations, it is important for the office to have the ability to make bulk changes to documents for publication. For example, it is crucial to be able to change the publication date of a series of documents or to insert missing data from an external database into the document almost instantly at the time of publication. These kinds of content manipulations must be scripted to be performed consistently, without human intervention.
+In many situations, it is important for the OPBO to have the ability to make bulk changes to documents at publication time. For example, it is crucial to be able to change the publication date of a series of documents or to insert missing data from an external database into the document almost instantly at the time of publication. These kinds of content manipulations must be scripted to be performed consistently, without human intervention.
 
 Conversely, it is also useful to be able to use a script to extract data from a document. For example, in the context of OPBO-related publications, it might be useful to extract from a series of costings notes for a single legislative measure the set of costs attributed to it so that a single table could be constructed and automatically kept up to date as publications are made.
 
