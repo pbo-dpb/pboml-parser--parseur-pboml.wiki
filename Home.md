@@ -8,7 +8,7 @@ Welcome to the PBOML wiki! This wiki is used to describe the PBOML language, a h
 
 PBOML is used to publish certain types of reports and analyses produced by the Office of the Parliamentary Budget Officer. Although its design was strongly oriented by this rather specific use, the imperative to keep the language and related tools content agnostic is a guiding value in their development.
 
-The PBOML language was designed to meet simple but crucial requirements in the context of an organization producing a large quantity of specialized publications under high constraints.
+The PBOML language was designed to meet simple but crucial requirements in the context of an organization producing a large quantity of specialized publications under high time and staffing constraints.
 
 ### Target Users
 
