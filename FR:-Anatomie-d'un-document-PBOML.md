@@ -50,6 +50,12 @@ L'objet `document` contient les clés suivantes :
 - **type** : un objet texte localisé qui doit décrire le type du document de manière détaillée. Par exemple, *Rapport* ou *Analyse*.
 - **copyright** : un objet texte localisé qui sera inséré dans le pied de page du document.
 
+### `slices`
+
+Une série d'objets de contenu (*tranches*) qui seront restitués séquentiellement sous forme de pile. Cet objet racine doit toujours être présent et doit avoir au moins un enfant, car il constitue la substance même d'un document PBOML.
+
+Veuillez vous référer au document spécifique aux tranches pour en savoir plus.
+
 ## Note sur les objets de texte localisé
 
 La nature intrinsèquement multilingue du PBOML implique que la plupart des variables présentant du texte doivent pouvoir être localisées. Pour cette raison, dans la documentation, nous utiliseront le type *objet texte localisé* pour décrire une variable texte déclinée en plusieurs langages.
