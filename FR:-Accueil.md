@@ -27,3 +27,9 @@ Dans de nombreuses situations, il est important que le bureau ait la possibilit�
 À l'inverse, il est aussi utile de pouvoir utiliser un script pour extraire des données depuis un document. Par exemple, dans le cadre des publications liées au BDPB, il pourrait être utile d'extraire d'une série de notes d'évaluation d'une même mesure législative l'ensemble de coûts lui étant attribués de façon à construire un seul tableau et le garder automatiquement à jour au fil des publications.
 
 Notre expérience avec un langage de balisage permissif, comme le HTML, nous montre que ces manipulations sont très difficiles à reproduire à grande échelle et sujettes au bris. Quand aux langages plus stricts - comme le XML ou le JSON - leur capacité à demeure lisible et éditable par un être humain s'amenuise rapidement.
+
+### Aucun logiciel spécifique
+
+Pour des raisons opérationnelles, la production du contenu doit être entièrement réalisée sans recours à des logiciels spécialisés. Un navigateur et, potentiellement, un éditeur de texte brut sont tout l'arsenal nécessaire aux utilisateurs.
+
+Cette contrainte exclue d'emblée les logiciels d'édition professionnels.
