@@ -17,3 +17,6 @@ Son usage, dans le cadre des opérations de publication, doit pouvoir être poss
 - _Personnel administratif_ : avec une formation d'une heure, sans expérience préalable en programmation, en vue d'effectuer des changements mineurs (par exemple, la correction d'une erreur typographique) via une interface graphique ou, très occasionnellement, directement dans le code source du fichier.
 - _Analystes économiques/financiers_ : formation d'une heure et expérience préalable avec des outils d'analyse statistiques en ligne de commande et/ou programmation de scripts (Stata, MATLAB, R, etc.). Ces utilisateurs doivent pouvoir assister le développeur dans la publication (en modifiant manuellement les chiffres ou le texte contenu dans une structure pré-existante).
 - _Développeur web junior_ : formation poussée, capable de manipuler l'entièreté d'un document en se fiant sur la documentation et impliquer les analystes dans le processus de révision/publication.
+
+Le PBOML se démarque d'autres formats alternatifs plus difficiles à opérer sans formation poussées, comme le LaTeX.
+
