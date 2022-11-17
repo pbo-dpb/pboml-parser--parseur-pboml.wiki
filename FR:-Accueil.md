@@ -33,3 +33,11 @@ Notre expérience avec un langage de balisage permissif, comme le HTML, nous mon
 Pour des raisons opérationnelles, la production du contenu doit être entièrement réalisée sans recours à des logiciels spécialisés. Un navigateur et, potentiellement, un éditeur de texte brut sont tout l'arsenal nécessaire aux utilisateurs.
 
 Cette contrainte exclue d'emblée les logiciels d'édition professionnels.
+
+### Imprimé et web
+
+Les produits d'analyse du BDPB sont destinés à différents médias: le Web et l'imprimé. En effet, alors que la majorité de la clientèle accède à ces documents via un support numérique, une version prête à imprimer (un PDF) doit être impérativement produite en vue de son dépôt officiel au Parlement.
+
+En plus de devoir répondre aux minimales prévues par le cadre législatif en matière d'accessibilité et de bilinguisme, nous nous efforçons d'aller au delà de ces normes lorsque possible. Par exemple, les versions Web des documents doivent être entièrement adapté à une consultation via un téléphone intelligent, tant en matière de responsivité (taille d'écran réduite) que de taille des fichiers en cas de connexion cellulaire limitée. Nous nous assurons également d'adopter les meilleures pratiques en matière de Web accessible et méta-données, et ce de façon systématique.
+
+Contrairement à une solution qui allierait un CMS doté d'un éditeur HTML WYSIWIG à un logiciel de traitement de texte, le langage PBOML et les outils lui étant associés ont été conçus de manière à produire des documents de la plus haute qualité en ne priorisant pas l'un de ces moyen de communication plutôt qu'un autre.
