@@ -1,0 +1,1 @@
+A PBOML document is a YAML file (UTF-8 encoded).
