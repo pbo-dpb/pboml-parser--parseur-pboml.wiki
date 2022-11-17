@@ -6,4 +6,4 @@ Bienvenue sur le wiki PBOML ! Ce wiki est utilisé pour décrire le langage PBOM
 
 ## Pages
 
-* [Pourquoi le PBOML ?](FR:-Pourquoi-le-PBOML-%3F)
+* [Pourquoi le PBOML ?](./FR:-Pourquoi-le-PBOML-%3F)
