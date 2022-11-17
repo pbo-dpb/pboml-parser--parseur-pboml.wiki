@@ -37,3 +37,16 @@ The `pboml` root object contains data solely used to describe the PBOML used in 
 The `pboml` object contains the following key:
 
 - **version**: The version of the PBOML used in this document. At the moment, the only possible value is `1.0.0`.
+
+### `document`
+
+The root object `document` contains data about the content of the document. The `document` object and all its variables are optional.
+
+The `document` object contains the following key:
+
+- **id**: a document id. Will be client visible as part of the document's footer.
+- **release_date**: a document release date, ideally formatted as a valid ISO8601 datetime. Will be presented to the end user as part of the document's header.
+- **title**: a localized string object that will be used prominently as the document's title.
+- **type**: a localized string object that should describe the document's type in a verbose way. For example, *Report* or *Analysis*.
+- **copyright**: a localized string object that will be inserted in the document's footer.
+
