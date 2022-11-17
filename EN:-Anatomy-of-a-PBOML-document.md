@@ -55,11 +55,10 @@ The `document` object contains the following keys:
 
 The inherently multilingual nature of PBOML means that most variables with text must be localizable. For this reason, in the documentation, we will use the type *localized text object* to describe a text variable that is declined in several languages.
 
-```json
-{
-  "en": "English String",
-  "fr": "French Text String"
-}
+```yaml
+a_localized_string_object:
+  en: "English String"
+  fr: "French Text String"
 ```
 
 For reasons related to Canadian legislation and the role of the OPBO, the languages that will be documented here are English and French (represented by their ISO 639-1 code). However, the PBOML language would allow the use of other languages if needed.
