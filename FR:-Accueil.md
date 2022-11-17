@@ -47,3 +47,11 @@ Contrairement à une solution qui allierait un CMS doté d'un éditeur HTML WYSI
 La nature du travail du BDPB impose une grande variété de contenus dans les documents publiés : texte riche, graphiques et tableaux sont légions.
 
 Quoi que le langage PBOML l'utilise abondamment dans ses tranches de texte, le recours à un langage de balisage simple (le Markdown, par exemple) comme seul support s'avère trop limitatif. Le recours à une structure prédéfinie s'avère également nécessaire par la contrainte énumérée plus tôt d'insertion et de lecture machine des données et méta-données dans les documents.
+
+### Côté client
+
+En raison de contraintes liées à l'absence d'une équipe dédiée à l'infrastructure Web, l'essentiel des opérations liées du processus de production doit s'effectuer côté client, sans recourir à un serveur. 
+
+Ainsi, les outils liés au PBOML (le parseur, le moteur de rendu et l'éditeur de contenu) sont conçus pour être exclusivement exécutés dans un navigateur Web. La génération de PDF, elle, est possible manuellement ou grâce au recours à un script s'exécutant à l'aide d'une solution infonuagique à la demande (en l'occurence, AWS Lambda).
+
+Finalement, parce que les fichiers contenant du PBOML sont essentiellement des fichiers de texte brut, ils peuvent être stockés et traités sans modifications par les progiciels de gestion de l'information utilisés dans les institutions fédérales (GCdocs, par exemple).
