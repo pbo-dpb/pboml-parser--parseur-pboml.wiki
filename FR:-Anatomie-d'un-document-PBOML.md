@@ -55,7 +55,7 @@ L'objet `document` contient les clés suivantes :
 La nature intrinsèquement multilingue du PBOML implique que la plupart des variables présentant du texte doivent pouvoir être localisées. Pour cette raison, dans la documentation, nous utiliseront le type *objet texte localisé* pour décrire une variable texte déclinée en plusieurs langages.
 
 ```yaml
-a_localized_string_object:
+une_variable_de_texte_bilingue:
   en: "English Text String"
   fr: "Chaîne de texte en français"
 ```
