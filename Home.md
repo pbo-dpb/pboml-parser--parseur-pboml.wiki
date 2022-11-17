@@ -18,4 +18,4 @@ The use of PBOML in publishing operations must be possible for a continuum of th
 - _Economic/Financial Analysts_: one hour training and prior experience with command line statistical analysis tools and/or script programming (Stata, MATLAB, R, etc.). These users should be able to assist the developer during the publishing process (by manually modifying numbers or text contained in a pre-structured PBOML document).
 - _Junior Developer_: advanced training, able to manipulate an entire document based on the documentation and involving analysts in the review/publishing process.
 
-
+PBOML stands in contrast to other alternative formats that are more difficult to operate without extensive training, such as LaTeX.
