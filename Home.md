@@ -27,3 +27,9 @@ In many situations, it is important for the OPBO to have the ability to make bul
 Conversely, it is also useful to be able to use a script to extract data from a document. For example, in the context of OPBO-related publications, it might be useful to extract from a series of costings notes for a single legislative measure the set of costs attributed to it so that a single table could be constructed and automatically kept up to date as publications are made.
 
 Our experience with a permissive markup language, such as HTML, shows us that these manipulations are very difficult to reproduce on a large scale and prone to breaking. As for stricter serialization languages - such as XML or JSON - their ability to remain human readable and editable diminishes very fast.
+
+### No specific software
+
+For operational reasons, the production of the content must be done entirely without the use of specialized software. A browser and, potentially, a plain text editor are all that users need.
+
+This constraint excludes professional editing software from the outset.
