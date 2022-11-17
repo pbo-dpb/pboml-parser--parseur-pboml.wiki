@@ -22,7 +22,7 @@ Le PBOML se démarque d'autres formats alternatifs plus difficiles à opérer sa
 
 ### Lisible par l'homme et par la machine
 
-Dans de nombreuses situations, il est important que le bureau ait la possibilité d'apporter des modifications en masse aux documents à publier. Par exemple, il est crucial de pouvoir modifier la date de publication d'une série de documents ou d'insérer des données manquantes provenant d'une base de données externe dans le document presque instantanément au moment de la publication. Ces types de manipulations de contenu doivent pouvoir être scriptés pour être exécutés de manière fiable, sans intervention humaine.
+Dans de nombreuses situations, il est important que le bureau ait la possibilité d'apporter des modifications en masse aux documents à publier, au moment même de leur publication. Par exemple, il est crucial de pouvoir modifier la date de publication d'une série de documents ou d'insérer des données manquantes provenant d'une base de données externe dans le document presque instantanément au moment de la publication. Ces types de manipulations de contenu doivent pouvoir être scriptés pour être exécutés de manière fiable, sans intervention humaine.
 
 À l'inverse, il est aussi utile de pouvoir utiliser un script pour extraire des données depuis un document. Par exemple, dans le cadre des publications liées au BDPB, il pourrait être utile d'extraire d'une série de notes d'évaluation d'une même mesure législative l'ensemble de coûts lui étant attribués de façon à construire un seul tableau et le garder automatiquement à jour au fil des publications.
 
