@@ -8,7 +8,7 @@ Bienvenue sur le wiki PBOML ! Ce wiki est utilisé pour décrire le langage PBOM
 
 Le langage PBOML est utilisé pour publier certains types de rapports et analyses produites par le Bureau du directeur parlementaire du budget. Malgré que sa conception ai été fortement orientée par cet usage plutôt spécifique, l'impératif de conserver le langage et les outils connexes agnostiques face au contenu publié est une valeur guidant leur développement.
 
-Le langage PBOML a été conçu pour répondre à des critères simples mais cruciaux dans le contexte d'une organisation produisant une grande quantité de publications spécialisées sous haute contrainte.
+Le langage PBOML a été conçu pour répondre à des critères simples mais cruciaux dans le contexte d'une organisation produisant une grande quantité de publications spécialisées sous haute contrainte de temps et de personnel.
 
 ### Utilisateurs cibles
 
