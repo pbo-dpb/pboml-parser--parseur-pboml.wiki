@@ -31,7 +31,7 @@ slices:
 
 ### `pboml`
 
-The PBOML root object contains data solely used to describe the PBOML used in the document. This object is required and must always be present at the root of the document. Conventionally, it is the first key presented at the beginning of the document.
+The `pboml` root object contains data solely used to describe the PBOML used in the document. This object is required and must always be present at the root of the document. Conventionally, it is the first key presented at the beginning of the document.
 
 The `pboml` object contains the following key:
 
