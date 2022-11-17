@@ -50,3 +50,16 @@ The `document` object contains the following keys:
 - **type**: a localized string object that should describe the document's type in a verbose way. For example, *Report* or *Analysis*.
 - **copyright**: a localized string object that will be inserted in the document's footer.
 
+
+## Note on Localized String Object
+
+The inherently multilingual nature of PBOML means that most variables with text must be localizable. For this reason, in the documentation, we will use the type *localized text object* to describe a text variable that is declined in several languages.
+
+```json
+{
+  en: "English String",
+  fr: "French Text String"
+}
+```
+
+For reasons related to Canadian legislation and the role of the OPBO, the languages that will be documented here are English and French (represented by their ISO 639-1 code). However, the PBOML language would allow the use of other languages if needed.
