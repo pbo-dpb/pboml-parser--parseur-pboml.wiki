@@ -1,3 +1,5 @@
 Bienvenue sur le wiki PBOML ! Ce wiki est utilisé pour décrire le langage PBOML, un langage de sérialisation de données lisible par l'homme basé sur YAML et utilisé pour publier des produits d'analyse sur le site web du PBO.
 
-> 🌐 [English](./Home)
+***
+🌐  [English](./Home) • Français
+***
