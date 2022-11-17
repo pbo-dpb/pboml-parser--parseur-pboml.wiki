@@ -37,3 +37,17 @@ L'objet `pboml` contient des données utilisées exclusivement pour décrire le 
 L'objet `pboml` contient la clé suivante :
 
 - **version**:  La version du PBOML utilisé dans ce document. À l'heure actuelle, la seule valeur possible est `1.0.0`.
+
+### `document`
+
+L'objet racine `document` contient des données sur le contenu du document. L'objet `document` et toutes ses variables sont facultatifs.
+
+L'objet `document` contient les clés suivantes :
+
+- **id** : un identifiant de document. Sera visible par le client comme partie du pied de page du document.
+- **release_date** : une date de publication du document, idéalement formatée au format ISO8601. Elle sera présentée à l'utilisateur final dans l'en-tête du document.
+- **title** : un objet texte localisé qui sera utilisé de manière proéminente comme titre du document.
+- **type** : un objet texte localisé qui doit décrire le type du document de manière détaillée. Par exemple, *Rapport* ou *Analyse*.
+- **copyright** : un objet texte localisé qui sera inséré dans le pied de page du document.
+
+
