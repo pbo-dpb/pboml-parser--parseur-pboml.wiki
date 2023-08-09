@@ -20,9 +20,11 @@ Here are the steps you need to follow in order to do that:
 If your paragraph contains annotations and you use the Paste from Word Button [Add reference], PBOML will display the paragraph as markdown but without the reference numbering that was contained in your original Word document. Here is an example:
 
 **On the word doc**
+
 [show picture of numbering on the word doc]
 
 **On the PBOML editor**
+
 [show picture of numbering on the the PBOML editor]
 
 Here are the following steps to add notes and references for your annotations.
