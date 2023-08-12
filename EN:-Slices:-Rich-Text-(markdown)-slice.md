@@ -17,7 +17,7 @@ As of version 1.0.0, there exists **seven** different slices. Each type of slice
 
 While slice objects differ from one another, certain fields are common regardless of the type of slice. 
 
-### List of fields common to all types of slice {#table-list-common-type}
+### List of fields common to all types of slice
 
 As of version 1.0.0, here is the list of common fields containing its name and its optionality:
 
@@ -83,7 +83,8 @@ slices:
 ```
 
 ### `type`
-The `type` field is where the type of slice is defined. Each type of slice has its own _supporting_ fields. 
+The `type` field is where the type of slice is defined. Each type of slice has its own _supporting_ fields. However, regardless of the value you give to the `type` field, the siblings **can always be any of the fields in the [common fields list](###-list-of-fields-common-to-all-types-of-slice
+)** (see [YAML documentation](https://yaml.org/spec/1.2.2/#61-indentation-spaces) for details the structure)
 
 ### `content`
 
