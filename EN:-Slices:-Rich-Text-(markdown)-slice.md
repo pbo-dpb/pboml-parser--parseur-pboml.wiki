@@ -28,7 +28,7 @@ While slice objects differ from one another, certain fields are common regardles
 |`alts`|optional|
 |`label`|optional|
 |`display_label`|optional|
-|`readonly: false`|optional|
+|`readonly`|optional|
 
 ### `type`
 
