@@ -15,7 +15,11 @@ As of version 1.0.0, there exists **seven** different slices. Each type of slice
 
 ## Anatomy of a slice object
 
-While slice objects differ from one another, certain fields are common regardless of the type of slice. As of version 1.0.0, here is the list of common fields containing its name and its optionality:
+While slice objects differ from one another, certain fields are common regardless of the type of slice. 
+
+### List of fields common to all types of slice {#table-list-common-type}
+
+As of version 1.0.0, here is the list of common fields containing its name and its optionality:
 
 >**The following field are found within all field excluding the `heading` slice. For further explanations see [Slice: heading]()**
 
@@ -28,9 +32,58 @@ While slice objects differ from one another, certain fields are common regardles
 |`alts`|optional|
 |`label`|optional|
 |`display_label`|optional|
-|`readonly`|optional|
+|`readonly: false`|optional|
+
+Within the `slices` root field, each individual slice could be listed as follows:
+
+```yaml
+pboml:
+  version: 1.0.0
+document:
+  id: EXAMPLE-123456
+  release_date: '2022-11-17T13:00:00.000Z'
+  title:
+    en: A Short Example Document
+    fr: Un court document d'exemple
+  type:
+    en: PBOML Documentation Series
+    fr: Série de documentation PBOML
+  copyright:
+    en: © Lorem Ipsum, 2022
+    fr: © Lorem Ipsum, 2022
+slices:
+  - type: heading
+    content:
+      en: Title 1
+      fr: Title 1
+    level: 0
+  - type: markdown
+    readonly: false
+    display_label: true
+    label:
+      en: Only slice of this document
+      fr: Seule tranche de ce document
+    content:
+      en: "This is an **example**."
+      fr: "Ceci est un **exemple**."
+  - type: markdown
+    label: {}
+    sources:
+      - en: ''
+        fr: ''
+    alts:
+      - en: ''
+        fr: ''
+    content:
+      en: >-
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+      fr: >-
+        tempor incididunt ut labore et dolore magna aliqua. Eleifend quam
+        adipiscing vitae proin sagittis nisl rhoncus.
+```
 
 ### `type`
+The `type` field is where the type of slice is defined. Each type of slice has its own _supporting_ fields. 
 
 ### `content`
 
