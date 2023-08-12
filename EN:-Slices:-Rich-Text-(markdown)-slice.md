@@ -83,7 +83,20 @@ slices:
 ```
 
 ### `type`
-The `type` field is where the type of slice is defined. Each type of slice has its own _supporting_ fields. However, regardless of the value you give to the `type` field, the siblings **can always be any of the fields in the [common fields list](#list-of-fields-common-to-all-types-of-slice)** (see [YAML documentation](https://yaml.org/spec/1.2.2/#61-indentation-spaces) for details the structure)
+The `type` field is where the type of slice is defined. Each type of slice has its own _supporting_ fields. However, regardless of the value you give to the `type` field, the siblings **can always be any of the fields in the [common fields list](#list-of-fields-common-to-all-types-of-slice)** (see [YAML documentation](https://yaml.org/spec/1.2.2/#61-indentation-spaces) for details on the structure).
+
+#### Supported values for the `type` field
+As of version 1.0.0, `pboml` documents currently support the following  values for the `type` field.
+
+|field name|description|
+|:-:|:-:|
+|`markdown`||
+|`heading`||
+|`table`||
+|`svg`||
+|`chart`||
+|`kvlist`||
+|`bitmap`||
 
 ### `content`
 
