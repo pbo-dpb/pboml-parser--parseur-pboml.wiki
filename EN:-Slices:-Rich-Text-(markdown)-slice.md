@@ -17,14 +17,31 @@ As of version 1.0.0, there exists **seven** different slices. Each type of slice
 
 While slice objects differ from one another, certain fields are common regardless of the type of slice. As of version 1.0.0, here is the list of common fields containing its name and its optionality:
 
->**The following field exludes the `heading` slice. Fof further explanations see [Slice: heading]()**
+>**The following field are found within all field excluding the `heading` slice. For further explanations see [Slice: heading]()**
 
 |field name|optionality|
 |:-:|:-:|
 |`type`|obligatory|
 |`content`|obligatory|
-|`source`|optional|
+|`sources`|optional|
 |`notes`|optional|
-|`alt`|optional|
-|||
+|`alts`|optional|
+|`label`|optional|
+|`display_label`|optional|
+|`readonly: false`|optional|
 
+### `type`
+
+### `content`
+
+### `sources`
+
+### `notes`
+
+### `alts`
+
+### `label`
+
+### `display_label`
+
+### `readonly`
