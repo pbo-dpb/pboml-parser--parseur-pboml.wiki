@@ -83,8 +83,7 @@ slices:
 ```
 
 ### `type`
-The `type` field is where the type of slice is defined. Each type of slice has its own _supporting_ fields. However, regardless of the value you give to the `type` field, the siblings **can always be any of the fields in the [common fields list](###-list-of-fields-common-to-all-types-of-slice
-)** (see [YAML documentation](https://yaml.org/spec/1.2.2/#61-indentation-spaces) for details the structure)
+The `type` field is where the type of slice is defined. Each type of slice has its own _supporting_ fields. However, regardless of the value you give to the `type` field, the siblings **can always be any of the fields in the [common fields list](#list-of-fields-common-to-all-types-of-slice)** (see [YAML documentation](https://yaml.org/spec/1.2.2/#61-indentation-spaces) for details the structure)
 
 ### `content`
 
