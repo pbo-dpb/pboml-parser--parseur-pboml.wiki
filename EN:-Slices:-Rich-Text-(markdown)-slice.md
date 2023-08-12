@@ -26,7 +26,7 @@ As of version 1.0.0, here is the list of common fields containing its name and i
 |field name|optionality|
 |:-:|:-:|
 |`type`|obligatory|
-|`content`|obligatory|
+|`content`|optional|
 |`sources`|optional|
 |`notes`|optional|
 |`alts`|optional|
@@ -83,31 +83,28 @@ slices:
 ```
 
 ### `type`
-The `type` field is where the type of slice is defined. Each type of slice has its own _supporting_ fields. However, regardless of the value you give to the `type` field, the siblings **can always be any of the fields in the [common fields list](#list-of-fields-common-to-all-types-of-slice)** (see [YAML documentation](https://yaml.org/spec/1.2.2/#61-indentation-spaces) for details on the structure).
+The `type` field is where the type of slice is defined. Each type of slice has its own _supporting_ fields. However, the value you give to the `type` field, defines the the siblings **can always be any of the fields in the [common fields list](#list-of-fields-common-to-all-types-of-slice)** (see [YAML documentation](https://yaml.org/spec/1.2.2/#61-indentation-spaces) for details on the structure).
 
 #### Supported values for the `type` field
-As of version 1.0.0, `pboml` documents currently support the following  values for the `type` field.
+As of version 1.0.0, `pboml` documents currently support the following  values for the `type` field:
+* `markdown`
+* `heading`
+* `table`
+* `svg`
+* `chart`
+* `kvlist`
+* `bitmap`
 
-|field name|description|
-|:-:|:-:|
-|`markdown`||
-|`heading`||
-|`table`||
-|`svg`||
-|`chart`||
-|`kvlist`||
-|`bitmap`||
-
+### `label`
+...
+### `display_label`
+...
+### `readonly`
+...
 ### `content`
-
+...
 ### `sources`
 
 ### `notes`
 
 ### `alts`
-
-### `label`
-
-### `display_label`
-
-### `readonly`
