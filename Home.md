@@ -9,3 +9,4 @@ Welcome to the PBOML wiki! This wiki is used to describe the PBOML language, a h
 * [Anatomy of a PBOML document](./EN:-Anatomy-of-a-PBOML-document)
 * [Slice Objects](./EN:-Slice-Objects)
     * [Markdown Slice](./EN:-Markdown-Slice)
+* [Annotations](./EN:-Annotations)
