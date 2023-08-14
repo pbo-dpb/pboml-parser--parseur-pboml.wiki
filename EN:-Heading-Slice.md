@@ -2,7 +2,7 @@
 The heading slice is used to represent a heading in a `pboml` document. It contains a string object. As of version 1.0.0, unlike most other slices, the content cannot be written with the markdown syntax.
 
 ## List of fields
-The list of valid field for the heading slice exludes some in the [List of fields common to all types of slice](./EN:-Slice-Objects#list-of-fields-common-to-all-types-of-slice) as mentionned therein. However, the fields that distinguishe the heading slice is the [`content`]() and [`level`]() field.
+The list of valid field for the heading slice exludes some in the [List of fields common to all types of slice](./EN:-Slice-Objects#list-of-fields-common-to-all-types-of-slice) as mentionned therein. However, the fields that distinguishe the heading slice is the [`content`](./EN:-Heading-Slice#content) and [`level`](./EN:-Heading-Slice#level) field.
 
 While slice objects differ from one another, certain fields are common regardless of the type of slice. 
 
