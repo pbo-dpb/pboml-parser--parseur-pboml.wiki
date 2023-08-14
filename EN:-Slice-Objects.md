@@ -1,5 +1,5 @@
 # Slice Objects
-`slices` is one of the three root objects found in a `pboml` document (see [Anatomy-of-a-PBOML-document](./EN:-Anatomy-of-a-PBOML-document)). 
+`slices` is one of the root objects found in a `pboml` document (see [Anatomy-of-a-PBOML-document](./EN:-Anatomy-of-a-PBOML-document)). 
 
 `slices` contains an array of content objects (referend to as slices) that will be sequentially rendered in stack. The order of each individual slice is therefore important.
 
