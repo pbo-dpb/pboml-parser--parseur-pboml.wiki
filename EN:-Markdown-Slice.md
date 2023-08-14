@@ -1,5 +1,5 @@
 # Markdown Slice
-The markdown slice contains markdown content. For further information on the markdown synthax, please refer to the [Markdown Guide](https://www.markdownguide.org/basic-syntax/).
+The markdown slice is used to represent paragraphs in a `pboml` document. It contains markdown content. For further information on the markdown synthax, please refer to the [Markdown Guide](https://www.markdownguide.org/basic-syntax/).
 
 ## List of fields
 The list of valid field for the markdown slice are the same as in the [List of fields common to all types of slice](./EN:-Slice-Objects#list-of-fields-common-to-all-types-of-slice). However, the field that distinguishes the markdown slice is the [`content`]() field.
