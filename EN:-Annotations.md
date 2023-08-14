@@ -188,15 +188,100 @@ annotations:
 ### `content_type`
 The `content_type` field is used to define the type of rendering engine to use to render what string content of the `content` field. As of version 1.0.0 of `pboml`, there are currently two supported content types: `markdown` and `bibtex`. For more details on both, you can visite these ressources:
 * [Markdown Guide](https://www.markdownguide.org/)
-* [Bibtext Guide](https://www.bibtex.com/g/bibtex-format/)
-
-
+* [Bibtext Guide](https://www.overleaf.com/learn/latex/Bibliography_management_with_bibtex)
 
 ### `content`
+The `content` field of an annotation object contains a localized text object to describe the text in several languages. For detail on the Localized String Object see [Note on Localized String Object](./EN:-Anatomy-of-a-PBOML-document#note-on-localized-string-object). As mentionned before, the content is rendered differently depending on [content type](). Below are example for each content type.
 
 #### Examples
 
+##### Markdown example
 Here is an example with the `markdown` content type:
+```yaml
+pboml:
+  version: 1.0.0
+document:
+  id: EXAMPLE-123456
+  release_date: '2022-11-17T13:00:00.000Z'
+  title:
+    en: A Short Example Document
+    fr: Un court document d'exemple
+  type:
+    en: PBOML Documentation Series
+    fr: Série de documentation PBOML
+  copyright:
+    en: © Lorem Ipsum, 2022
+    fr: © Lorem Ipsum, 2022
+slices:
+  - type: markdown
+    readonly: false
+    display_label: true
+    label:
+      en: First slice of this document
+      fr: Première tranche de ce document
+    content:
+      en: "Here I reference the annotation with an id of 1 using markdown [^1]."
+      fr: "Ici j'ai référencé l'annotation avec l'id de 1 en utilisant markdown [^1]."
+annotations:
+  - id: 1
+    content_type: markdown
+    content:
+      en: '[_Old Age Security Act_](https://laws-lois.justice.gc.ca/eng/acts/O-9/).'
+      fr: >-
+        [_Loi sur la sécurité de la
+        vieillesse_](https://laws-lois.justice.gc.ca/fra/lois/o-9/).
+```
 
+##### Bibtex example
 
 Here is an example with the `bibtext` content type:
+```yaml
+pboml:
+  version: 1.0.0
+document:
+  id: EXAMPLE-123456
+  release_date: '2022-11-17T13:00:00.000Z'
+  title:
+    en: A Short Example Document
+    fr: Un court document d'exemple
+  type:
+    en: PBOML Documentation Series
+    fr: Série de documentation PBOML
+  copyright:
+    en: © Lorem Ipsum, 2022
+    fr: © Lorem Ipsum, 2022
+slices:
+  - type: markdown
+    readonly: false
+    display_label: true
+    label:
+      en: First slice of this document
+      fr: Première tranche de ce document
+    content:
+      en: "Here I reference the annotation with an id of 1 using bibtex [^abc]."
+      fr: "Ici j'ai référencé l'annotation avec l'id de 1 en utilisant bibtex [^abc]."
+annotations:
+  - id: 1
+    content_type: bibtex
+    content:
+      en: |-
+        @book{latex:companion,
+          author = {Frank Mittelbach and Michel Gossens
+                    and Johannes Braams and David Carlisle
+                    and Chris Rowley},
+          year = {2004},
+          title = {The {\LaTeX} Companion},
+          publisher = {Addison-Wesley Professional},
+          edition = {2}
+        }
+      fr: |-
+        @book{latex:companion,
+          author = {Frank Mittelbach and Michel Gossens
+                    and Johannes Braams and David Carlisle
+                    and Chris Rowley},
+          year = {2004},
+          title = {The {\LaTeX} Companion},
+          publisher = {Addison-Wesley Professional},
+          edition = {2}
+        }
+```
