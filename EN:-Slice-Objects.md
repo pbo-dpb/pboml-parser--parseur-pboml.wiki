@@ -183,8 +183,57 @@ The `alts` field is optional. It can be used to add textual descriptions related
 ### `label`
 The `label` field is optional. It can be used to add a label to a slice. The `label` field contains a Localized String Object. Each String Objects is represented in the supported languages (see [Supported Languages](./EN:-Supported-Languages)).
 
+#### Example
+```yaml
+type: markdown
+display_label: true
+label:
+  en: Lorem ipsum dolor sit amet, consectetur adipiscing elit
+  fr: Nunc vehicula libero quis lacinia viverra
+content:
+  en: 
+    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam eu ligula
+    fringilla, pellentesque odio ut.
+  fr: 
+    Praesent efficitur iaculis scelerisque. Fusce vitae risus justo. Integer
+    ultricies nulla in ex blandit vestibulum.
+```
+
 ### `display_label`
 The `display_label` field contains a boolean that defines the visibility of the content in `label` field. The `display_label` field is optional, however if absent the default value is `true` therefore displaying the content of the label field. If set to `false`, the content won't be visible on the rendered document, however it will be present in the contents metadata.
 
+#### Example
+```yaml
+type: markdown
+display_label: true
+label:
+  en: Lorem ipsum dolor sit amet, consectetur adipiscing elit
+  fr: Nunc vehicula libero quis lacinia viverra
+content:
+  en: 
+    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam eu ligula
+    fringilla, pellentesque odio ut.
+  fr: 
+    Praesent efficitur iaculis scelerisque. Fusce vitae risus justo. Integer
+    ultricies nulla in ex blandit vestibulum.
+```
+
 ### `readonly`
 The `readonly` field contains a boolean that defines the editability of the slice object through the `pboml` editor. The `readonly` field is optional, however if absent the default value is `false` thus making the slice editable. If set to `true`, the content will only be visible but not editable through the `pboml` editor.
+
+#### Example
+```yaml
+type: markdown
+readonly: true
+display_label: true
+label:
+  en: Lorem ipsum dolor sit amet, consectetur adipiscing elit
+  fr: Nunc vehicula libero quis lacinia viverra
+content:
+  en: 
+    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam eu ligula
+    fringilla, pellentesque odio ut.
+  fr: 
+    Praesent efficitur iaculis scelerisque. Fusce vitae risus justo. Integer
+    ultricies nulla in ex blandit vestibulum.
+```
