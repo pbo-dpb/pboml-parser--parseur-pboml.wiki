@@ -1,10 +1,11 @@
 # Slice Objects
 `slices` is one of the root objects found in a `pboml` document (see [Anatomy-of-a-PBOML-document](./EN:-Anatomy-of-a-PBOML-document)). 
 
-`slices` contains an array of content objects (referend to as slices) that will be sequentially rendered in stack. The order of each individual slice is therefore important.
+`slices` contains an array of content objects (referenced to as slices) that will be sequentially rendered in stack. The order of each individual slice is therefore important.
 
 ## Types of slices
-As of version 1.0.0, there exists **seven** different slices. Each type of slice has its own special field, however their are certain fields that are common to all slice type. Here is a list of the different types of slices that can be found in a `pboml` document:
+As of version 1.0.0, there exists **seven** different slices. Each type of slice has its own special fields, however there are certain fields that are common to all slice types. Here is a list of the different types of slices that can be found in a `pboml` document:
+
 * `markdown`
 * `heading`
 * `table`
@@ -15,7 +16,7 @@ As of version 1.0.0, there exists **seven** different slices. Each type of slice
 
 ## Anatomy of a slice object
 
-While slice objects differ from one another, certain fields are common regardless of the type of slice. 
+While slice objects differ from one another, certain fields are common regardless of the slice type.
 
 ### List of fields common to all types of slice
 
@@ -28,7 +29,7 @@ As of version 1.0.0, here is the list of common fields containing its name and i
 
 |field name|type|optionality|Description|
 |:-:|:-:|:-:|:-:|
-|`id`|String|optional|A string used to uniquely identifie a slice object|
+|`id`|String|optional|A string used to uniquely identify a slice object|
 |`type`|String|obligatory|Defines the type of slice
 |`content`|Localized String Object|optional|Contains the content of the slice. Rendered differently depending on the value of the `type` field
 |`sources`|Array of Localized String Object|optional|Contains sources relevant to the content of the slice
