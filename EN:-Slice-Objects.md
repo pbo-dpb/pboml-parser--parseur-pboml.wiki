@@ -21,18 +21,19 @@ While slice objects differ from one another, certain fields are common regardles
 
 As of version 1.0.0, here is the list of common fields containing its name and its optionality:
 
->**The following field are found within all field excluding the `heading` slice. For further explanations see [Slice: heading]()**
+>**The following field are found within all slices excluding the `heading` slice which only uses a subset. For further explanations see [Slice: heading]()**
 
-|field name|optionality|
-|:-:|:-:|
-|`type`|obligatory|
-|`content`|optional|
-|`sources`|optional|
-|`notes`|optional|
-|`alts`|optional|
-|`label`|optional|
-|`display_label`|optional|
-|`readonly: false`|optional|
+|field name|type|optionality|Description|
+|:-:|:-:|:-:|:-:|
+|`id`|String|optional|A string used to uniquely identifie a slice object|
+|`type`|String|obligatory|Defines the type of slice
+|`content`|Localized String Object|optional|Contains the content of the slice. Rendered differently depending on the value of the `type` field
+|`sources`|Array of Localized String Object|optional|Contains sources relevant to the content of the slice
+|`notes`|Array of Localized String Object|optional|Contains notes relevant to the content of the slice
+|`alts`|Array of Localized String Object|optional|Contains textual descriptions relevant to the content of the slice
+|`label`|Localized String Object|optional|Contains text that will label the slice
+|`display_label`|boolean|optional|Decides if the text contained in the `label` field will be visible
+|`readonly`|boolean|optional|Decides the editability of the slice object through the `pboml` editor 
 
 Within the `slices` root field, each individual slice could be listed as follows:
 
@@ -95,16 +96,95 @@ As of version 1.0.0, `pboml` documents currently support the following  values f
 * `kvlist`
 * `bitmap`
 
-### `label`
-...
-### `display_label`
-...
-### `readonly`
-...
 ### `content`
-...
+The `content` field is where the content of the slice is defined. This field is optional, however abcence of it defeats the purpose a slice object since it is the field where resides the content of the slice that will be rendered. The `content` field contains an array of Localized String Objects. Each String Objects is represented in the supported languages (see [Supported Languages](./EN:-Supported-Languages)). The content of the String Object is rendered differently depending on the value of the `type` field. 
+
 ### `sources`
+The `souces` field is optional. It can be used to define the different sources related to the content of the markdown slice. The `sources` field contains an array of Localized String Objects. Each String Objects is represented in the supported languages (see [Supported Languages](./EN:-Supported-Languages)).
+
+#### Example
+```yaml
+  - type: markdown
+    content:
+        en: >-
+            Lorem ipsum dolor sit amet, ad saperet consectetuer vel. Qui nemore integre te. Quo ex nostro inciderint liberavisse, et quas congue possim nec. At accumsan lobortis quaerendum ius, in nisl urbanitas reformidans qui. Mel pertinacia assueverit an, est an bonorum nominati, numquam epicuri quo ex. Te congue omnium usu. In est dolorem mentitum, ne eos lorem vocibus, per intellegam instructior ei.
+        fr: >-
+            Eu sed sumo detraxit. Blandit suavitate id vis, accumsan mediocrem neglegentur per et. Nam te legere vivendo forensibus, sed ut modus assentior sententiae. Facilisis intellegebat sit ei, idque repudiare persequeris qui et. Pro no periculis hendrerit incorrupte, ad iuvaret commune mea, id tempor concludaturque usu. Nam ea delicata pericula, aperiri sententiae pro id.
+    sources:
+      - en: >-
+          Treasury Board of Canada Secretariat, Supplementary Estimates (A),
+          2023-24.
+        fr: >-
+          Secrétariat du Conseil du Trésor du Canada, Budget supplémentaire des
+          dépenses (A), 2023-2024.
+      - en: >-
+          Public Health Agency of Canada, Opioid- and Stimulant-related Harms in
+          Canada.
+        fr: >-
+          Agence de la santé publique du Canada, Méfaits associés aux opioïdes
+          et aux stimulants au Canada.
+```
 
 ### `notes`
+The `notes` field is optional. It can be used to add relevant notes related to the content of the markdown slice. The `notes` field contains an array of Localized String Objects. Each String Objects is represented in the supported languages (see [Supported Languages](./EN:-Supported-Languages)).
+
+#### Example
+```yaml
+  - type: markdown
+    content:
+        en: >-
+            Lorem ipsum dolor sit amet, ad saperet consectetuer vel. Qui nemore integre te. Quo ex nostro inciderint liberavisse, et quas congue possim nec. At accumsan lobortis quaerendum ius, in nisl urbanitas reformidans qui. Mel pertinacia assueverit an, est an bonorum nominati, numquam epicuri quo ex. Te congue omnium usu. In est dolorem mentitum, ne eos lorem vocibus, per intellegam instructior ei.
+        fr: >-
+            Eu sed sumo detraxit. Blandit suavitate id vis, accumsan mediocrem neglegentur per et. Nam te legere vivendo forensibus, sed ut modus assentior sententiae. Facilisis intellegebat sit ei, idque repudiare persequeris qui et. Pro no periculis hendrerit incorrupte, ad iuvaret commune mea, id tempor concludaturque usu. Nam ea delicata pericula, aperiri sententiae pro id.
+    notes:
+      - en: '*Data for 2022 is only available from January to September.'
+        fr: >-
+          *Pour 2022, seules les données de janvier à septembre sont
+          disponibles. 
+      - en: >-
+          Some data at the provincial or territorial level have been suppressed
+          to address concerns around releasing small numbers.
+        fr: >-
+          Certaines données provinciales et territoriales ont été supprimées
+          pour tenir compte des préoccupations relatives à la publication de
+          chiffres peu élevés.
+```
 
 ### `alts`
+The `alts` field is optional. It can be used to add textual descriptions related to the content of the markdown slice. The `alts` field contains an array of Localized String Objects. Each String Objects is represented in the supported languages (see [Supported Languages](./EN:-Supported-Languages)).
+
+#### Example
+```yaml
+  - type: markdown
+    content:
+        en: >-
+            Lorem ipsum dolor sit amet, ad saperet consectetuer vel. Qui nemore integre te. Quo ex nostro inciderint liberavisse, et quas congue possim nec. At accumsan lobortis quaerendum ius, in nisl urbanitas reformidans qui. Mel pertinacia assueverit an, est an bonorum nominati, numquam epicuri quo ex. Te congue omnium usu. In est dolorem mentitum, ne eos lorem vocibus, per intellegam instructior ei.
+        fr: >-
+            Eu sed sumo detraxit. Blandit suavitate id vis, accumsan mediocrem neglegentur per et. Nam te legere vivendo forensibus, sed ut modus assentior sententiae. Facilisis intellegebat sit ei, idque repudiare persequeris qui et. Pro no periculis hendrerit incorrupte, ad iuvaret commune mea, id tempor concludaturque usu. Nam ea delicata pericula, aperiri sententiae pro id.
+    alts:
+      - en: >
+          More than half of the proposed spending in these Supplementary
+          Estimates (roughly $13 billion) relates to the negotiation and
+          resolution of Indigenous claims.
+        fr: >-
+          Le DPB est disposé à offrir des séances d’information ou à répondre à
+          des questions sur tout poste figurant dans le budget des dépenses du
+          gouvernement.
+      - en: >
+          More than half of the proposed spending in these Supplementary
+          Estimates (roughly $13 billion) relates to the negotiation and
+          resolution of Indigenous claims.
+        fr: >-
+          Le DPB est disposé à offrir des séances d’information ou à répondre à
+          des questions sur tout poste figurant dans le budget des dépenses du
+          gouvernement.
+```
+
+### `label`
+The `label` field is optional. It can be used to add a label to a slice. The `label` field contains a Localized String Object. Each String Objects is represented in the supported languages (see [Supported Languages](./EN:-Supported-Languages)).
+
+### `display_label`
+The `display_label` field contains a boolean that defines the visibility of the content in `label` field. The `display_label` field is optional, however if absent the default value is `true` therefore displaying the content of the label field. If set to `false`, the content won't be visible on the rendered document, however it will be present in the contents metadata.
+
+### `readonly`
+The `readonly` field contains a boolean that defines the editability of the slice object through the `pboml` editor. The `readonly` field is optional, however if absent the default value is `false` thus making the slice editable. If set to `true`, the content will only be visible but not editable through the `pboml` editor.
