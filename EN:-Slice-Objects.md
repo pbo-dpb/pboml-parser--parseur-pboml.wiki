@@ -31,13 +31,14 @@ As of version 1.0.0, here is the list of common fields containing its name and i
 |:-:|:-:|:-:|:-:|
 |`id`|String|optional|A string used to uniquely identify a slice object|
 |`type`|String|obligatory|Defines the type of slice
-|`content`|Localized String Object|optional|Contains the content of the slice. Rendered differently depending on the value of the `type` field
 |`sources`|Array of Localized String Object|optional|Contains sources relevant to the content of the slice
 |`notes`|Array of Localized String Object|optional|Contains notes relevant to the content of the slice
 |`alts`|Array of Localized String Object|optional|Contains textual descriptions relevant to the content of the slice
 |`label`|Localized String Object|optional|Contains text that will label the slice
 |`display_label`|boolean|optional|Decides if the text contained in the `label` field will be visible
 |`readonly`|boolean|optional|Decides the editability of the slice object through the `pboml` editor 
+|`referenced_as`|Localized String Object|optional|Defines a slice as a string identity (i.e. `Figure 1.1`)
+|`presentation`|String|optional|Defines the presentation format of the slice (either blanc "", `figure` or `aside`)
 
 Within the `slices` root field, each individual slice could be listed as follows:
 
@@ -100,9 +101,6 @@ As of version 1.0.0, `pboml` documents currently support the following values fo
 * `chart`
 * `kvlist`
 * `bitmap`
-
-### `content`
-The `content` field is where the content of the slice is defined. This field is optional, however absence of it defeats the purpose a slice object since it is the field where resides the content of the slice that will be rendered. The `content` field contains an array of Localized String Objects. Each String Objects is represented in the supported languages (see [Supported Languages](./EN:-Supported-Languages)). The content of the String Object is rendered differently depending on the value of the `type` field. 
 
 ### `sources`
 The `souces` field is optional. It can be used to define the different sources related to the content of the markdown slice. The `sources` field contains an array of Localized String Objects. Each String Objects is represented in the supported languages (see [Supported Languages](./EN:-Supported-Languages)).
@@ -241,4 +239,38 @@ content:
   fr: 
     Praesent efficitur iaculis scelerisque. Fusce vitae risus justo. Integer
     ultricies nulla in ex blandit vestibulum.
+```
+
+### `referenced_as`
+The `referenced_as` field is optional. It can be used to define a string which will define a slice. It is usually used in `svg`, `tables`. `chart` and `bitmap` slices. The `referenced_as` field contains a Localized String Object. Each String Objects is represented in the supported languages (see [Supported Languages](./EN:-Supported-Languages)).
+
+#### Example
+```yaml
+  - type: svg
+    presentation: figure
+    referenced_as:
+      en: Summary Figure 1
+      fr: Figure 1 du résumé
+    content:
+      en: >-
+        <svg .... </svg>
+      fr: >-
+        <svg .... </svg>
+```
+
+### `presentation`
+The `presentation` field is optional. It can be used to define how the slice will be presentated. The `presentation` field contains a String. As of version 1.0.0, there are three types of values that are supported: blanc `""`, `figure` or `aside`).
+
+#### Example
+```yaml
+  - type: svg
+    presentation: figure
+    referenced_as:
+      en: Summary Figure 1
+      fr: Figure 1 du résumé
+    content:
+      en: >-
+        <svg .... </svg>
+      fr: >-
+        <svg .... </svg>
 ```
