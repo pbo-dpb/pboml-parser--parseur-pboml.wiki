@@ -10,9 +10,9 @@ As of version 1.0.0, here is the list of fields contained in each annotation:
 
 |field name|type|optionality|Description|
 |:-:|:-:|:-:|:-:|
-|`id`|String|optional|A string used to uniquely identifie an Annotation Object|
+|`id`|String|obligatory|A string used to uniquely identifie an Annotation Object|
 |`content_type`|String|obligatory|Defines the annotation's editing format
-|`content`|Localized String Object|optional|Contains the annotation. Rendered differently depending on the value of the `content_type` field
+|`content`|Localized String Object|obligatory|Contains the annotation. Rendered differently depending on the value of the `content_type` field
 
 Within the `annotations` root field, each individual annotation could be listed as follows:
 
