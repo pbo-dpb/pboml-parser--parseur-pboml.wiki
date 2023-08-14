@@ -21,7 +21,7 @@ While slice objects differ from one another, certain fields are common regardles
 
 As of version 1.0.0, here is the list of common fields containing its name and its optionality:
 
->**The following field are found within all slices excluding the `heading` slice which only uses a subset. For further explanations see [Slice: heading]()**
+>**The following field are found within all slices excluding the `heading` slice which only uses a subset. For further explanations see [Slice: heading](https://github.com/pbo-dpb/pboml-parser--parseur-pboml/wiki/EN:-Heading-Slice)**
 
 > **For detail on the Localized String Object see [Note on Localized String Object
 ](./EN:-Anatomy-of-a-PBOML-document#note-on-localized-string-object)**
@@ -88,10 +88,10 @@ slices:
 
 
 ### `type`
-The `type` field is where the type of slice is defined. Each type of slice has its own _supporting_ fields. However, the value you give to the `type` field, defines the the siblings **can always be any of the fields in the [common fields list](#list-of-fields-common-to-all-types-of-slice)** (see [YAML documentation](https://yaml.org/spec/1.2.2/#61-indentation-spaces) for details on the structure).
+The `type` field is where the type of slice is defined. Each type of slice has its own _supporting_ fields. However, the value you give to the `type` field defines the siblings field will be included. However, siblings **can always be any of the fields in the [common fields list](#list-of-fields-common-to-all-types-of-slice)** (see [YAML documentation](https://yaml.org/spec/1.2.2/#61-indentation-spaces) for details on the structure).
 
 #### Supported values for the `type` field
-As of version 1.0.0, `pboml` documents currently support the following  values for the `type` field:
+As of version 1.0.0, `pboml` documents currently support the following values for the `type` field:
 * `markdown`
 * `heading`
 * `table`
@@ -101,7 +101,7 @@ As of version 1.0.0, `pboml` documents currently support the following  values f
 * `bitmap`
 
 ### `content`
-The `content` field is where the content of the slice is defined. This field is optional, however abcence of it defeats the purpose a slice object since it is the field where resides the content of the slice that will be rendered. The `content` field contains an array of Localized String Objects. Each String Objects is represented in the supported languages (see [Supported Languages](./EN:-Supported-Languages)). The content of the String Object is rendered differently depending on the value of the `type` field. 
+The `content` field is where the content of the slice is defined. This field is optional, however absence of it defeats the purpose a slice object since it is the field where resides the content of the slice that will be rendered. The `content` field contains an array of Localized String Objects. Each String Objects is represented in the supported languages (see [Supported Languages](./EN:-Supported-Languages)). The content of the String Object is rendered differently depending on the value of the `type` field. 
 
 ### `sources`
 The `souces` field is optional. It can be used to define the different sources related to the content of the markdown slice. The `sources` field contains an array of Localized String Objects. Each String Objects is represented in the supported languages (see [Supported Languages](./EN:-Supported-Languages)).
