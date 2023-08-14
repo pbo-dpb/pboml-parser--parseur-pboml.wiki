@@ -23,6 +23,9 @@ As of version 1.0.0, here is the list of common fields containing its name and i
 
 >**The following field are found within all slices excluding the `heading` slice which only uses a subset. For further explanations see [Slice: heading]()**
 
+> **For detail on the Localized String Object see [Note on Localized String Object
+](./EN:-Anatomy-of-a-PBOML-document#note-on-localized-string-object)**
+
 |field name|type|optionality|Description|
 |:-:|:-:|:-:|:-:|
 |`id`|String|optional|A string used to uniquely identifie a slice object|
@@ -82,6 +85,7 @@ slices:
         tempor incididunt ut labore et dolore magna aliqua. Eleifend quam
         adipiscing vitae proin sagittis nisl rhoncus.
 ```
+
 
 ### `type`
 The `type` field is where the type of slice is defined. Each type of slice has its own _supporting_ fields. However, the value you give to the `type` field, defines the the siblings **can always be any of the fields in the [common fields list](#list-of-fields-common-to-all-types-of-slice)** (see [YAML documentation](https://yaml.org/spec/1.2.2/#61-indentation-spaces) for details on the structure).
