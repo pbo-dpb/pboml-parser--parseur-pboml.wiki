@@ -23,8 +23,26 @@ slices:
       en: Only slice of this document
       fr: Seule tranche de ce document
     content:
-      en: "This is an **example**."
-      fr: "Ceci est un **exemple**."
+      en: "This is an **example**. Here I reference the annotation with an id of 1 [^1]."
+      fr: "Ceci est un **exemple**. Ici j'ai référencé l'annotation avec l'id de 1 [^1]."
+annotations:
+  - id: 1
+    content_type: markdown
+    content:
+      en: '[_Old Age Security Act_](https://laws-lois.justice.gc.ca/eng/acts/O-9/).'
+      fr: >-
+        [_Loi sur la sécurité de la
+        vieillesse_](https://laws-lois.justice.gc.ca/fra/lois/o-9/).
+  - id: 2
+    content_type: markdown
+    content:
+      en: >-
+        Treasury Board of Canada Secretariat. [Supplementary Estimates (A),
+        2023-24](https://www.canada.ca/en/treasury-board-secretariat/services/planned-government-spending/supplementary-estimates/supplementary-estimates-a-2023-24.html).
+      fr: >-
+        Secrétariat du Conseil du Trésor du Canada. [Budget supplémentaire des
+        dépenses (A),
+        2023-2024](https://www.canada.ca/fr/secretariat-conseil-tresor/services/depenses-prevues/budgets-supplementaires/budget-supplementaire-depenses-a-2023-2024.html).
 ```
 > HTML Preview: [English](https://pboml.opbo-bdpb.ca/index.html?payload=pboml%3A%0A%20%20version%3A%201.0.0%0Adocument%3A%0A%20%20id%3A%20EXAMPLE-123456%0A%20%20release_date%3A%20%272022-11-17T13%3A00%3A00.000Z%27%0A%20%20title%3A%0A%20%20%20%20en%3A%20A%20Short%20Example%20Document%0A%20%20%20%20fr%3A%20Un%20court%20document%20d%27exemple%0A%20%20type%3A%0A%20%20%20%20en%3A%20PBOML%20Documentation%20Series%0A%20%20%20%20fr%3A%20S%C3%A9rie%20de%20documentation%20PBOML%0A%20%20copyright%3A%0A%20%20%20%20en%3A%20%C2%A9%20Lorem%20Ipsum%2C%202022%0A%20%20%20%20fr%3A%20%C2%A9%20Lorem%20Ipsum%2C%202022%0Aslices%3A%0A%20%20-%20type%3A%20markdown%0A%20%20%20%20readonly%3A%20false%0A%20%20%20%20display_label%3A%20true%0A%20%20%20%20label%3A%0A%20%20%20%20%20%20en%3A%20Only%20slice%20of%20this%20document%0A%20%20%20%20%20%20fr%3A%20Seule%20tranche%20de%20ce%20document%0A%20%20%20%20content%3A%0A%20%20%20%20%20%20en%3A%20%22This%20is%20an%20%2A%2Aexample%2A%2A.%22%0A%20%20%20%20%20%20fr%3A%20%22Ceci%20est%20un%20%2A%2Aexemple%2A%2A.%22) | [French](https://pboml.opbo-bdpb.ca/index.fr.html?payload=pboml%3A%0A%20%20version%3A%201.0.0%0Adocument%3A%0A%20%20id%3A%20EXAMPLE-123456%0A%20%20release_date%3A%20%272022-11-17T13%3A00%3A00.000Z%27%0A%20%20title%3A%0A%20%20%20%20en%3A%20A%20Short%20Example%20Document%0A%20%20%20%20fr%3A%20Un%20court%20document%20d%27exemple%0A%20%20type%3A%0A%20%20%20%20en%3A%20PBOML%20Documentation%20Series%0A%20%20%20%20fr%3A%20S%C3%A9rie%20de%20documentation%20PBOML%0A%20%20copyright%3A%0A%20%20%20%20en%3A%20%C2%A9%20Lorem%20Ipsum%2C%202022%0A%20%20%20%20fr%3A%20%C2%A9%20Lorem%20Ipsum%2C%202022%0Aslices%3A%0A%20%20-%20type%3A%20markdown%0A%20%20%20%20readonly%3A%20false%0A%20%20%20%20display_label%3A%20true%0A%20%20%20%20label%3A%0A%20%20%20%20%20%20en%3A%20Only%20slice%20of%20this%20document%0A%20%20%20%20%20%20fr%3A%20Seule%20tranche%20de%20ce%20document%0A%20%20%20%20content%3A%0A%20%20%20%20%20%20en%3A%20%22This%20is%20an%20%2A%2Aexample%2A%2A.%22%0A%20%20%20%20%20%20fr%3A%20%22Ceci%20est%20un%20%2A%2Aexemple%2A%2A.%22)
 
@@ -55,6 +73,12 @@ The `document` object contains the following keys:
 An array of content object (*slices*) that will be sequentially rendered in stack. This root object must always be present and must have at least one child, as it constitutes the meat of a PBOML document.
 
 Please refer to the slice specific document to learn more.
+
+### `annotations`
+
+An array of content object (*annotations*) that will sequentially render each reference. This root object is optional.
+
+Please refer to the annotation specific document to learn more.
 
 ## Note on Localized String Object
 
