@@ -8,7 +8,112 @@ The list of valid field are all included in the [List of fields common to all ty
 |field name|type|optionality|Description|
 |:-:|:-:|:-:|:-:|
 |`type`|String|Obligatory|Set to `kvlist`
-|`content`|YAML Array|Obligatory|Contains Key Value Objects with their respective content
 |`prototype`|YAML Objects|Obligatory|Contains information about the key and the value (`type` and `label`)
+|`content`|YAML Array|Obligatory|Contains Key Value Objects with their respective content
 
+Here is an example of KV slice containing these fields:
+```yaml
+  - type: kvlist
+    label:
+      en: Data Sources
+      fr: Sources des données
+    content:
+      - key:
+          content:
+            fr: Données diverses sur les appels d’assurance emploi
+            en: Various data about EI appeals
+        value:
+          content:
+            en: Employment and Social Development Canada (ESDC)
+            fr: Emploi et Développement social Canada (EDSC)
+      - key:
+          content:
+            fr: Données publiques diverses du TSS
+            en: 'Various public SST data '
+        value:
+          content:
+            fr: Tribunal de la sécurité sociale
+            en: 'Social Security Tribunal '
+    prototype:
+      key:
+        type: markdown
+        label:
+          en: Variable
+          fr: Variable
+      value:
+        type: markdown
+        label:
+          en: Source
+          fr: Source
+```
+
+## Field descriptions
+
+### `prototype`
+The `prototype` field defines information related to all the keys and values in the KV slice. Thus, there are only two valid fields: `key` and `value`.
+
+Here is an example of a `prototype` field:
+```yaml
+    prototype:
+      key:
+        type: markdown
+        label:
+          en: Variable
+          fr: Variable
+      value:
+        type: markdown
+        label:
+          en: Source
+          fr: Source
+```
+Here are the descriptions for both of them:
+
+#### List of valid fields for the `key` field under the `prototype`
+|field name|type|optionality|Description|
+|:-:|:-:|:-:|:-:|
+|`type`|String|Obligatory|As of version 1.0.0, only `markdown` is supported
+|`label`|Localised String Object|Obligatory|Defines the title of the key
+
+#### List of valid fields for the `value` field under the `prototype`
+|field name|type|optionality|Description|
+|:-:|:-:|:-:|:-:|
+|`type`|String|Obligatory|As of version 1.0.0, only `markdown` is supported
+|`label`|Localised String Object|Obligatory|Defines the title of the key
+
+### `content`
+The `content` field can only be rendered correctly if the format of the keys and values have been defined in the [`prototype` field](). The `content` field contains an array of keys and values with each there own content.
+
+Here is an example of the `content` field:
+```yaml
+    content:
+      - key:
+          content:
+            en: '1112'
+            fr: Données diverses sur les appels d’assurance emploi
+        value:
+          content:
+            en: Employment and Social Development Canada (ESDC)
+            fr: Emploi et Développement social Canada (EDSC)
+      - key:
+          content:
+            fr: Données publiques diverses du TSS
+            en: 'Various public SST data '
+        value:
+          content:
+            fr: Tribunal de la sécurité sociale
+            en: 'Social Security Tribunal '
+```
+
+A Key-Value Object only has two field:`key` and `value`. Below are the descriptions for both of them:
+> For more details regarding the Localized String Object, see a [Note on Localized String Object](./EN:-Anatomy-of-a-PBOML-document#note-on-localized-string-object)
+
+#### List of valid fields for the `key` field under the `content`
+|field name|type|optionality|Description|
+|:-:|:-:|:-:|:-:|
+|`content`|Localised String Object|Obligatory|Defines the title of the key
+
+#### List of valid fields for the `value` field under the `content`
+|field name|type|optionality|Description|
+|:-:|:-:|:-:|:-:|
+|`content`|Localised String Object|Obligatory|Defines the title of the key
 
