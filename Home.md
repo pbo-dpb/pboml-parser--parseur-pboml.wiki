@@ -12,5 +12,6 @@ Welcome to the PBOML wiki! This wiki is used to describe the PBOML language, a h
     * [Markdown Slice](./EN:-Markdown-Slice)
     * [Table Slice](./EN:-Table-Slice)
     * [SVG Slice](./EN:-SVG-Slice)
+    * [KV Slice](./EN:-KV-Slice)
 * [Annotations](./EN:-Annotations)
 * [Supported languages](./EN:-Supported-Languages)
