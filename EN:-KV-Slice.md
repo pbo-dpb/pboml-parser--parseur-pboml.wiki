@@ -81,7 +81,7 @@ Here are the descriptions for both of them:
 |`label`|Localised String Object|Obligatory|Defines the title of the key
 
 ### `content`
-The `content` field can only be rendered correctly if the format of the keys and values have been defined in the [`prototype` field](). The `content` field contains an array of keys and values with each there own content.
+The `content` field can only be rendered correctly if the format of the keys and values have been defined in the [`prototype` field](./EN%3A-KV-Slice#prototype). The `content` field contains an array of keys and values with there own content each.
 
 Here is an example of the `content` field:
 ```yaml
