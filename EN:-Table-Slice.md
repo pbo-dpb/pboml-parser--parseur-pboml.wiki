@@ -231,7 +231,7 @@ A variable is structured as such:
         is_descriptive: {true or false}
 ```
 
-In the [table example](), The variables are: *"Department"* and all the different *"Totals"* and *"Per FTE"* that are grouped by year.
+In the [Table Example](./EN%3A-Table-Slice/#table-1---spending-on-salaries-by-selected-departments), The variables are: *"Department"* and all the different *"Totals"* and *"Per FTE"* that are grouped by year.
 
 In the `pboml` document, this is how it looks:
 ```yaml
@@ -314,12 +314,12 @@ In the `pboml` document, this is how it looks:
 
 
 #### `label`
-The `label` field is obligatory in order to properly render the table. It is represented by a [localized string object](). 
+The `label` field is obligatory in order to properly render the table. It is represented by a [Localized String Object](./EN:-Anatomy-of-a-PBOML-document#note-on-localized-string-object). 
 
 #### `group`
-The `group` field is optional. It In order to allows the renderer to groups the rows into a defined groupes, it is necessary to group with the exact same `group` field. This field is represented by a [localized string object](). 
+The `group` field is optional. It In order to allows the renderer to groups the rows into a defined groupes, it is necessary to group with the exact same `group` field. This field is represented by a [Localized String Object](./EN:-Anatomy-of-a-PBOML-document#note-on-localized-string-object). 
 
-In the [table example](), the variables `total20162017` and `perfte20162017` are grouped together because they have the same `group` field.
+In the [Table Example](./EN%3A-Table-Slice/#table-1---spending-on-salaries-by-selected-departments), the variables `total20162017` and `perfte20162017` are grouped together because they have the same `group` field.
 
 In the `pboml` document, this is how it looks:
 ```yaml
@@ -356,9 +356,9 @@ In the `pboml` document, this is how it looks:
 ```
 
 #### `unit`
-The `unit` field is optional. It describes the type of unit that is used to represented the values of their respected variable. The units are represented by a [localized string object](). 
+The `unit` field is optional. It describes the type of unit that is used to represented the values of their respected variable. The units are represented by a [Localized String Object](./EN:-Anatomy-of-a-PBOML-document#note-on-localized-string-object). 
 
-In the [table example](), the variables `department` has not units and the variable `total20162017` has the unit `$ millions`.
+In the [Table Example](./EN%3A-Table-Slice/#table-1---spending-on-salaries-by-selected-departments), the variables `department` has not units and the variable `total20162017` has the unit `$ millions`.
 
 In the `pboml` document, this is how it looks:
 ```yaml
@@ -384,9 +384,9 @@ In the `pboml` document, this is how it looks:
 ```
 
 #### `type`
-The `type` field is obligatory. It describes the type of value that is used to represented the values of their respected variable. As of version 1.0.0 of `pboml`, there are currently only two different types of values: `number` and `markdown`. The units are represented by a [localized string object](). 
+The `type` field is obligatory. It describes the type of value that is used to represented the values of their respected variable. As of version 1.0.0 of `pboml`, there are currently only two different types of values: `number` and `markdown`. The units are represented by a [Localized String Object](./EN:-Anatomy-of-a-PBOML-document#note-on-localized-string-object). 
 
-In the [table example](), the type of the variables are `department` is set to `markdown` and for the variable `total20162017` it is set to `number`.
+In the [Table Example](./EN%3A-Table-Slice/#table-1---spending-on-salaries-by-selected-departments), the type of the variables are `department` is set to `markdown` and for the variable `total20162017` it is set to `number`.
 
 In the `pboml` document, this is how it looks:
 ```yaml
@@ -419,11 +419,11 @@ The `emphasize` field is optional. It is describe by a boolean. If set to `true`
 The `is_descriptive` field is optional. It is describe by a boolean. If set to `true`, the renderer will emphasize the variable and all its respective values (in a different way than the `emphasize`). If this field is absent, it would be the same as if it where set to `false`and no emphasize will be rendered. 
 
 ### `content`
-Once the variables have been defined in the [`variables` field](). The content can be added to the `content` field as an element of a [YAML array](https://yaml.org/spec/1.2.2/#21-collections).
+Once the variables have been defined in the [`variables` field](./EN%3A-Table-Slice/#variables). The content can be added to the `content` field as an element of a [YAML Array](https://yaml.org/spec/1.2.2/#21-collections).
 
 The structure of a content object relies entirely on the variable that were defined in the `variables` field. Each field contained in a content object must have have a name that was defines in the `variables` field. Each content object is rendered sequentially from left to right of the table. 
 
-To illustrate, see the [table example](): the values inside the first two colomns (*"Total government"* and *"Department of National Defense"*) are defined in the table slice as follows:
+To illustrate, see the [Table Example](./EN%3A-Table-Slice/#table-1---spending-on-salaries-by-selected-departments): the values inside the first two colomns (*"Total government"* and *"Department of National Defense"*) are defined in the table slice as follows:
 
 ```yaml
 ...
