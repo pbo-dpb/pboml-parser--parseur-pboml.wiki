@@ -18,41 +18,191 @@ To simplify the explanation of the different fields, this section will rely on t
 
 ### Reference: Table Example
 
-<section class="flex flex-col gap-4 print:mt-4 @container/slice flex   break-inside-avoid-page" id="table-21"><h2 class="font-thin break-after-avoid text-2xl"><span class="[&amp;:not(:last-child)]:after:content-[&quot;–&quot;] after:mx-1 after:text-gray-500 first:font-normal">Table 1 - </span><span class="[&amp;:not(:last-child)]:after:content-[&quot;–&quot;] after:mx-1 after:text-gray-500 first:font-normal">Spending on salaries by selected departments</span></h2><div class="overflow-x-auto"><!----><table class="min-w-full w-max lg:w-full table-fixed border-collapse  break-inside-avoid lg:table print:table print:text-sm"><caption class="sr-only">Table 1, Spending on salaries by selected departments</caption><thead><tr><td class=" w-32"></td><th class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto sticky left-0 bg-gray-100 lg:bg-transparent dark:bg-gray-950 w-32" scope="row"><div class="flex flex-col gap-.5"><!----><span class=""><p>Department</p>
-</span><!----></div></th><th class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24" scope="col"><p>Total government</p>
-</th><th class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24" scope="col"><p>Department of National Defense</p>
-</th><th class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24" scope="col"><p>Royal Canadian Mounted Police</p>
-</th><th class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24" scope="col"><p>Canadian Revenue Agency</p>
-</th><th class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24" scope="col"><p>Employment Social Development Canada</p>
-</th><th class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24" scope="col"><p>Public Health Agency of Canada</p>
-</th><th class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24" scope="col"><p>Canada Border and Services Agency</p>
-</th></tr></thead><tbody><tr><th scope="rowgroup" rowspan="2" class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-32">2016-2017</th><th class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto sticky left-0 bg-gray-100 lg:bg-transparent dark:bg-gray-950 w-32" scope="row"><div class="flex flex-col gap-.5"><!----><span class=""><p>Total</p>
-</span><span class="text-gray-800 dark:text-gray-200 font-normal"><p>$ millions</p>
-</span></div></th><td class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24">27,484</td><td class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24">6,719</td><td class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24">2,362</td><td class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24">2,668</td><td class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24">1,463</td><td class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24">174</td><td class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24">972</td></tr><tr><!----><th class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto sticky left-0 bg-gray-100 lg:bg-transparent dark:bg-gray-950 w-32" scope="row"><div class="flex flex-col gap-.5"><!----><span class=""><p>Per FTE</p>
-</span><span class="text-gray-800 dark:text-gray-200 font-normal"><p>$</p>
-</span></div></th><td class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24">79,473</td><td class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24">75,860</td><td class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24">80,978</td><td class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24">68,881</td><td class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24">67,025</td><td class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24">82,062</td><td class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24">71,806</td></tr></tbody><tbody><tr><th scope="rowgroup" rowspan="2" class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-32">2017-2018</th><th class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto sticky left-0 bg-gray-100 lg:bg-transparent dark:bg-gray-950 w-32" scope="row"><div class="flex flex-col gap-.5"><!----><span class=""><p>Total</p>
-</span><span class="text-gray-800 dark:text-gray-200 font-normal"><p>$ millions</p>
-</span></div></th><td class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24">29,189</td><td class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24">7,075</td><td class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24">2,476</td><td class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24">2,941</td><td class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24">1,563</td><td class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24">179</td><td class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24">985</td></tr><tr><!----><th class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto sticky left-0 bg-gray-100 lg:bg-transparent dark:bg-gray-950 w-32" scope="row"><div class="flex flex-col gap-.5"><!----><span class=""><p>Per FTE</p>
-</span><span class="text-gray-800 dark:text-gray-200 font-normal"><p>$</p>
-</span></div></th><td class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24">82,354</td><td class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24">78,788</td><td class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24">83,766</td><td class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24">73,968</td><td class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24">68,579</td><td class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24">86,223</td><td class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24">72,797</td></tr></tbody><tbody><tr><th scope="rowgroup" rowspan="2" class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-32">2018-2019</th><th class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto sticky left-0 bg-gray-100 lg:bg-transparent dark:bg-gray-950 w-32" scope="row"><div class="flex flex-col gap-.5"><!----><span class=""><p>Total</p>
-</span><span class="text-gray-800 dark:text-gray-200 font-normal"><p>$ millions</p>
-</span></div></th><td class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24">30,912</td><td class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24">7,358</td><td class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24">2,559</td><td class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24">2,973</td><td class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24">1,632</td><td class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24">184</td><td class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24">1,293</td></tr><tr><!----><th class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto sticky left-0 bg-gray-100 lg:bg-transparent dark:bg-gray-950 w-32" scope="row"><div class="flex flex-col gap-.5"><!----><span class=""><p>Per FTE</p>
-</span><span class="text-gray-800 dark:text-gray-200 font-normal"><p>$</p>
-</span></div></th><td class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24">83,956</td><td class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24">80,005</td><td class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24">85,678</td><td class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24">71,493</td><td class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24">68,579</td><td class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24">86,223</td><td class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24">92,703</td></tr></tbody><tbody><tr><th scope="rowgroup" rowspan="2" class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-32">2019-2020</th><th class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto sticky left-0 bg-gray-100 lg:bg-transparent dark:bg-gray-950 w-32" scope="row"><div class="flex flex-col gap-.5"><!----><span class=""><p>Total</p>
-</span><span class="text-gray-800 dark:text-gray-200 font-normal"><p>$ millions</p>
-</span></div></th><td class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24">32,571</td><td class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24">7,580</td><td class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24">2,617</td><td class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24">3,078</td><td class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24">1,751</td><td class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24">203</td><td class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24">1,163</td></tr><tr><!----><th class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto sticky left-0 bg-gray-100 lg:bg-transparent dark:bg-gray-950 w-32" scope="row"><div class="flex flex-col gap-.5"><!----><span class=""><p>Per FTE</p>
-</span><span class="text-gray-800 dark:text-gray-200 font-normal"><p>$</p>
-</span></div></th><td class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24">85,240</td><td class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24">81,284</td><td class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24">84,112</td><td class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24">73,737</td><td class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24">70,870</td><td class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24">88,348</td><td class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24">80,353</td></tr></tbody><tbody><tr><th scope="rowgroup" rowspan="2" class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-32">2020-2021</th><th class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto sticky left-0 bg-gray-100 lg:bg-transparent dark:bg-gray-950 w-32" scope="row"><div class="flex flex-col gap-.5"><!----><span class=""><p>Total</p>
-</span><span class="text-gray-800 dark:text-gray-200 font-normal"><p>$ millions</p>
-</span></div></th><td class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24">34,585</td><td class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24">7,760</td><td class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24">2,658</td><td class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24">3,658</td><td class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24">2,009</td><td class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24">261</td><td class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24">1,247</td></tr><tr><!----><th class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto sticky left-0 bg-gray-100 lg:bg-transparent dark:bg-gray-950 w-32" scope="row"><div class="flex flex-col gap-.5"><!----><span class=""><p>Per FTE</p>
-</span><span class="text-gray-800 dark:text-gray-200 font-normal"><p>$</p>
-</span></div></th><td class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24">88,498</td><td class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24">85,108</td><td class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24">85,679</td><td class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24">84,442</td><td class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24">70,984</td><td class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24">91,165</td><td class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24">86,644</td></tr></tbody><tbody><tr><th scope="rowgroup" rowspan="2" class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-32">2021-2022</th><th class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto sticky left-0 bg-gray-100 lg:bg-transparent dark:bg-gray-950 w-32" scope="row"><div class="flex flex-col gap-.5"><!----><span class=""><p>Total</p>
-</span><span class="text-gray-800 dark:text-gray-200 font-normal"><p>$ millions</p>
-</span></div></th><td class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24">37,439</td><td class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24">8,018</td><td class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24">2,909</td><td class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24">3,840</td><td class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24">2,372</td><td class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24">384</td><td class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24">1,418</td></tr><tr><!----><th class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto sticky left-0 bg-gray-100 lg:bg-transparent dark:bg-gray-950 w-32" scope="row"><div class="flex flex-col gap-.5"><!----><span class=""><p>Per FTE</p>
-</span><span class="text-gray-800 dark:text-gray-200 font-normal"><p>$</p>
-</span></div></th><td class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24">90,578</td><td class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24">88,017</td><td class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24">93,358</td><td class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24">76,874</td><td class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24">73,167</td><td class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24">88,011</td><td class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24">94,146</td></tr></tbody></table></div><div class="flex flex-col gap-2"><dl class="flex flex-col grid-cols-3 gap-1 border-l-2 border-gray-200 dark:border-gray-700 pl-2 "><dt class="text-sm font-semibold">Sources</dt><div class="prose-sm prose-p:my-0 prose-td:border prose-td:border-gray-300 dark:prose-td:border-gray-700 prose-td:p-2 prose-th:border prose-th:border-gray-300 dark:prose-th:border-gray-700 prose-th:font-semibold prose-th:p-2 prose-th:text-left prose-table:table-fixed prose-table:w-full"><p>Receiver General for Canada</p>
-<p>Office of the Parliamentary Budget Officer</p>
-</div></dl></div></section>
+<section class="flex flex-col gap-4 print:mt-4 @container/slice flex   break-inside-avoid-page" id="table-21">
+   <h2 class="font-thin break-after-avoid text-2xl"><span class="[&amp;:not(:last-child)]:after:content-[&quot;–&quot;] after:mx-1 after:text-gray-500 first:font-normal">Table 1 - </span><span class="[&amp;:not(:last-child)]:after:content-[&quot;–&quot;] after:mx-1 after:text-gray-500 first:font-normal">Spending on salaries by selected departments</span></h2>
+   <div class="overflow-x-auto">
+      <!---->
+      <table class="min-w-full w-max lg:w-full table-fixed border-collapse  break-inside-avoid lg:table print:table print:text-sm">
+         <caption class="sr-only">Table 1, Spending on salaries by selected departments</caption>
+         <thead>
+            <tr>
+               <td class=" w-32"></td>
+               <th class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto sticky left-0 bg-gray-100 lg:bg-transparent dark:bg-gray-950 w-32" scope="row">
+                  <div class="flex flex-col gap-.5">
+                     <!---->
+                     <span class="">
+                        <p>Department</p>
+                     </span>
+                     <!---->
+                  </div>
+               </th>
+               <th class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24" scope="col">
+                  <p>Total government</p>
+               </th>
+               <th class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24" scope="col">
+                  <p>Department of National Defense</p>
+               </th>
+               <th class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24" scope="col">
+                  <p>Royal Canadian Mounted Police</p>
+               </th>
+               <th class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24" scope="col">
+                  <p>Canadian Revenue Agency</p>
+               </th>
+               <th class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24" scope="col">
+                  <p>Employment Social Development Canada</p>
+               </th>
+               <th class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24" scope="col">
+                  <p>Public Health Agency of Canada</p>
+               </th>
+               <th class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24" scope="col">
+                  <p>Canada Border and Services Agency</p>
+               </th>
+            </tr>
+         </thead>
+         <tbody>
+            <tr>
+               <th scope="rowgroup" rowspan="2" class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-32">2016-2017</th>
+               <th class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto sticky left-0 bg-gray-100 lg:bg-transparent dark:bg-gray-950 w-32" scope="row">
+                  <div class="flex flex-col gap-.5">
+                     <!---->
+                     <span class="">
+                        <p>Total</p>
+                     </span>
+                     <span class="text-gray-800 dark:text-gray-200 font-normal">
+                        <p>$ millions</p>
+                     </span>
+                  </div>
+               </th>
+               <td class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24">27,484</td>
+               <td class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24">6,719</td>
+               <td class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24">2,362</td>
+               <td class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24">2,668</td>
+               <td class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24">1,463</td>
+               <td class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24">174</td>
+               <td class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24">972</td>
+            </tr>
+            <tr>
+               <!---->
+               <th class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto sticky left-0 bg-gray-100 lg:bg-transparent dark:bg-gray-950 w-32" scope="row">
+                  <div class="flex flex-col gap-.5">
+                     <!---->
+                     <span class="">
+                        <p>Per FTE</p>
+                     </span>
+                     <span class="text-gray-800 dark:text-gray-200 font-normal">
+                        <p>$</p>
+                     </span>
+                  </div>
+               </th>
+               <td class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24">79,473</td>
+               <td class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24">75,860</td>
+               <td class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24">80,978</td>
+               <td class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24">68,881</td>
+               <td class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24">67,025</td>
+               <td class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24">82,062</td>
+               <td class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24">71,806</td>
+            </tr>
+         </tbody>
+         <tbody>
+            <tr>
+               <th scope="rowgroup" rowspan="2" class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-32">2017-2018</th>
+               <th class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto sticky left-0 bg-gray-100 lg:bg-transparent dark:bg-gray-950 w-32" scope="row">
+                  <div class="flex flex-col gap-.5">
+                     <!---->
+                     <span class="">
+                        <p>Total</p>
+                     </span>
+                     <span class="text-gray-800 dark:text-gray-200 font-normal">
+                        <p>$ millions</p>
+                     </span>
+                  </div>
+               </th>
+               <td class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24">29,189</td>
+               <td class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24">7,075</td>
+               <td class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24">2,476</td>
+               <td class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24">2,941</td>
+               <td class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24">1,563</td>
+               <td class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24">179</td>
+               <td class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24">985</td>
+            </tr>
+            <tr>
+               <!---->
+               <th class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto sticky left-0 bg-gray-100 lg:bg-transparent dark:bg-gray-950 w-32" scope="row">
+                  <div class="flex flex-col gap-.5">
+                     <!---->
+                     <span class="">
+                        <p>Per FTE</p>
+                     </span>
+                     <span class="text-gray-800 dark:text-gray-200 font-normal">
+                        <p>$</p>
+                     </span>
+                  </div>
+               </th>
+               <td class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24">82,354</td>
+               <td class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24">78,788</td>
+               <td class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24">83,766</td>
+               <td class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24">73,968</td>
+               <td class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24">68,579</td>
+               <td class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24">86,223</td>
+               <td class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24">72,797</td>
+            </tr>
+         </tbody>
+         <tbody>
+            <tr>
+               <th scope="rowgroup" rowspan="2" class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-32">2018-2019</th>
+               <th class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto sticky left-0 bg-gray-100 lg:bg-transparent dark:bg-gray-950 w-32" scope="row">
+                  <div class="flex flex-col gap-.5">
+                     <!---->
+                     <span class="">
+                        <p>Total</p>
+                     </span>
+                     <span class="text-gray-800 dark:text-gray-200 font-normal">
+                        <p>$ millions</p>
+                     </span>
+                  </div>
+               </th>
+               <td class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24">30,912</td>
+               <td class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24">7,358</td>
+               <td class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24">2,559</td>
+               <td class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24">2,973</td>
+               <td class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24">1,632</td>
+               <td class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24">184</td>
+               <td class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24">1,293</td>
+            </tr>
+            <tr>
+               <!---->
+               <th class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto sticky left-0 bg-gray-100 lg:bg-transparent dark:bg-gray-950 w-32" scope="row">
+                  <div class="flex flex-col gap-.5">
+                     <!---->
+                     <span class="">
+                        <p>Per FTE</p>
+                     </span>
+                     <span class="text-gray-800 dark:text-gray-200 font-normal">
+                        <p>$</p>
+                     </span>
+                  </div>
+               </th>
+               <td class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24">83,956</td>
+               <td class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24">80,005</td>
+               <td class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24">85,678</td>
+               <td class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24">71,493</td>
+               <td class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24">68,579</td>
+               <td class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24">86,223</td>
+               <td class="border border-gray-300 dark:border-gray-700 p-.5 text-center leading-snug hyphens-auto w-24">92,703</td>
+            </tr>
+         </tbody>
+      </table>
+   </div>
+   <div class="flex flex-col gap-2">
+      <dl class="flex flex-col grid-cols-3 gap-1 border-l-2 border-gray-200 dark:border-gray-700 pl-2 ">
+         <dt class="text-sm font-semibold">Sources</dt>
+         <div class="prose-sm prose-p:my-0 prose-td:border prose-td:border-gray-300 dark:prose-td:border-gray-700 prose-td:p-2 prose-th:border prose-th:border-gray-300 dark:prose-th:border-gray-700 prose-th:font-semibold prose-th:p-2 prose-th:text-left prose-table:table-fixed prose-table:w-full">
+            <p>Receiver General for Canada</p>
+            <p>Office of the Parliamentary Budget Officer</p>
+         </div>
+      </dl>
+   </div>
+</section>
 
 ### `variables`
 The `variables` field is where the each variable object is defined. A variable object is simply a an element of the stub of the table (the box head).
@@ -162,72 +312,6 @@ In the `pboml` document this is how it looks:
         group:
           en: 2018-2019
           fr: 2018-2019
-        unit:
-          en: $
-          fr: $
-      total20192020:
-        label:
-          en: Total
-          fr: Total
-        type: number
-        group:
-          en: 2019-2020
-          fr: 2019-2020
-        unit:
-          en: $ millions
-          fr: Millions de $
-      perfte20192020:
-        label:
-          en: Per FTE
-          fr: Par ETP
-        type: number
-        group:
-          en: 2019-2020
-          fr: 2019-2020
-        unit:
-          en: $
-          fr: $
-      total20202021:
-        label:
-          en: Total
-          fr: Total
-        type: number
-        group:
-          en: 2020-2021
-          fr: 2020-2021
-        unit:
-          en: $ millions
-          fr: Millions de $
-      perfte20202021:
-        label:
-          en: Per FTE
-          fr: Par ETP
-        type: number
-        group:
-          en: 2020-2021
-          fr: 2020-2021
-        unit:
-          en: $
-          fr: $
-      total20212022:
-        label:
-          en: Total
-          fr: Total
-        type: number
-        group:
-          en: 2021-2022
-          fr: 2021-2022
-        unit:
-          en: $ millions
-          fr: Millions de $
-      perfte20212022:
-        label:
-          en: Per FTE
-          fr: Par ETP
-        type: number
-        group:
-          en: 2021-2022
-          fr: 2021-2022
         unit:
           en: $
           fr: $
@@ -359,13 +443,6 @@ To illustrate, see the [table example](): the values inside the first two colomn
         perfte20172018: 82354
         total20182019: 30912
         perfte20182019: 83956
-        total20192020: 32571
-        perfte20192020: 85240
-        total20202021: 34585
-        perfte20202021: 88498
-        total20212022: 37439
-        perfte20212022: 90578
-        tensions: 0
       - department:
           fr: Ministère de la Défense nationale
           en: Department of National Defense
@@ -375,12 +452,5 @@ To illustrate, see the [table example](): the values inside the first two colomn
         perfte20172018: 78788
         total20182019: 7358
         perfte20182019: 80005
-        total20192020: 7580
-        perfte20192020: 81284
-        total20202021: 7760
-        perfte20202021: 85108
-        total20212022: 8018
-        perfte20212022: 88017
-        tensions: 0
 ...
 ```
