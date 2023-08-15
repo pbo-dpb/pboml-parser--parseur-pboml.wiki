@@ -429,9 +429,10 @@ The `emphasize` field is optional. It is describe by a boolean. If set to `true`
 The `is_descriptive` field is optional. It is described by a boolean. Think of descriptive variables as a private key column on a relational database's table. If set to `true`, the renderer will render the content of that variable as a `<th />` cell.
 
 ### `content`
-Once the variables have been defined in the [`variables` field](./EN%3A-Table-Slice/#variables). The content can be added to the `content` field as an element of a [YAML Array](https://yaml.org/spec/1.2.2/#21-collections).
 
-The structure of a content object relies entirely on the variable that were defined in the `variables` field. Each field contained in a content object must have have a name that was defines in the `variables` field. Each content object is rendered sequentially from left to right of the table. 
+Once the variables have been defined in the [`variables` field](./EN%3A-Table-Slice/#variables), the content can be added to the `content` field as an object part of a [YAML Array](https://yaml.org/spec/1.2.2/#21-collections).
+
+The structure of a content object relies entirely on the variables that were defined in the `variables` field. Each field contained in a content object is keyed by a corresponding key on the `variables` object. In a typical table, each content object is rendered as a column, sequentially from left to right on the table.
 
 To illustrate, see the [Table Example](./EN%3A-Table-Slice/#table-1---spending-on-salaries-by-selected-departments): the values inside the first two colomns (*"Total government"* and *"Department of National Defense"*) are defined in the table slice as follows:
 
