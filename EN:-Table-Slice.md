@@ -5,21 +5,17 @@ The table slice is used to display a data table in the `pboml` document.
 The list of valid field are all included in the [List of fields common to all types of slice](./EN:-Slice-Objects#list-of-fields-common-to-all-types-of-slice).
 
 ### List of fields unique to the table slice
-
 |field name|type|optionality|Description|
 |:-:|:-:|:-:|:-:|
 |`type`|String|Obligatory|Set to `table`
-|`variables`|Variables objects|Obligatory|Contains all the variables of the table with there associated information
-|`content`|YAML array|Obligatory|Contains variable objects with there associated values
+|`variables`|Variables objects|Obligatory|Contains all the variables of the table and their relevant information (contains the element of the stub of the table)
+|`content`|YAML array|Obligatory|Contains variable objects with there associated values (contains the data of the table)
 
 ## Field descriptions
-
-To simplify the explanation of the different fields, this section will rely on the following table example.
-
-### Reference: Table Example
+To simplify the explanation of the different fields, this section will rely on the following table example:
 
 <section class="flex flex-col gap-4 print:mt-4 @container/slice flex   break-inside-avoid-page" id="table-21">
-   <h2 class="font-thin break-after-avoid text-2xl"><span class="[&amp;:not(:last-child)]:after:content-[&quot;–&quot;] after:mx-1 after:text-gray-500 first:font-normal">Table 1 - </span><span class="[&amp;:not(:last-child)]:after:content-[&quot;–&quot;] after:mx-1 after:text-gray-500 first:font-normal">Spending on salaries by selected departments</span></h2>
+   <h3 class="font-thin break-after-avoid text-2xl"><span class="[&amp;:not(:last-child)]:after:content-[&quot;–&quot;] after:mx-1 after:text-gray-500 first:font-normal">Table 1 - </span><span class="[&amp;:not(:last-child)]:after:content-[&quot;–&quot;] after:mx-1 after:text-gray-500 first:font-normal">Spending on salaries by selected departments</span></h3>
    <div class="overflow-x-auto">
       <!---->
       <table class="min-w-full w-max lg:w-full table-fixed border-collapse  break-inside-avoid lg:table print:table print:text-sm">
@@ -211,12 +207,12 @@ The `variables` field is where the each variable object is defined. A variable o
 
 |field name|type|optionality|Description|
 |:-:|:-:|:-:|:-:|
-|`label`|Localised String Object|Obligatory|Descrubes the variable
-|`group`|Localised String Object|Optional|Allows to label a variable to a certain field
+|`label`|Localised String Object|Obligatory|Describes the variable
+|`group`|Localised String Object|Optional|Allows to group a variable to a field
 |`units`|Localised String Object|Optional|Allows to add custom units to the values that are represented by the variable
-|`type`|String|Optional|Describe the type of value the variable represents (number or markdown)
-|`emphasize`|Boolean|Optional|Allows add a color emphasis on the values of the variable
-|`is_descriptive`|Boolean|Optional|Allors to add a color emphasis to the values of the variable to indicate if it is descriptive
+|`type`|String|Optional|Describe the type of value that is represented by the variable (`number` or `markdown`)
+|`emphasize`|Boolean|Optional|Allows to add a color emphasis on the values of the variable
+|`is_descriptive`|Boolean|Optional|Allows to add a color emphasis to the values of the variable to indicate if it is descriptive
 
 A variable is structured as such:
 ```yaml
@@ -235,10 +231,9 @@ A variable is structured as such:
         is_descriptive: {true or false}
 ```
 
-#### Example
-In the [table example](), the variables are *"Deparment"* and all the totals all the *"Totals"* and *"Per FTE"* that are grouped by year.
+In the [table example](), The variables are: *"Department"* and all the different *"Totals"* and *"Per FTE"* that are grouped by year.
 
-In the `pboml` document this is how it looks:
+In the `pboml` document, this is how it looks:
 ```yaml
   - type:table
     content:
@@ -322,12 +317,11 @@ In the `pboml` document this is how it looks:
 The `label` field is obligatory in order to properly render the table. It is represented by a [localized string object](). 
 
 #### `group`
-The `groupe` field is optional. It In order to allows the renderer to groups the rows into a defined groupes, it is necessary to groupe that you wish to group have the exact same `group` field. It is represented by a [localized string object](). 
+The `group` field is optional. It In order to allows the renderer to groups the rows into a defined groupes, it is necessary to group with the exact same `group` field. This field is represented by a [localized string object](). 
 
 In the [table example](), the variables `total20162017` and `perfte20162017` are grouped together because they have the same `group` field.
 
-In the `pboml` document this is how it looks:
-
+In the `pboml` document, this is how it looks:
 ```yaml
 ...
     variables:
@@ -364,9 +358,9 @@ In the `pboml` document this is how it looks:
 #### `unit`
 The `unit` field is optional. It describes the type of unit that is used to represented the values of their respected variable. The units are represented by a [localized string object](). 
 
-In the [table example](), the unit of the variables are `department` has not units and for the variable `total20162017` the unit is $ millions`.
+In the [table example](), the variables `department` has not units and the variable `total20162017` has the unit `$ millions`.
 
-In the `pboml` document this is how it looks:
+In the `pboml` document, this is how it looks:
 ```yaml
 ...
     variables:
@@ -394,7 +388,7 @@ The `type` field is obligatory. It describes the type of value that is used to r
 
 In the [table example](), the type of the variables are `department` is set to `markdown` and for the variable `total20162017` it is set to `number`.
 
-In the `pboml` document this is how it looks:
+In the `pboml` document, this is how it looks:
 ```yaml
 ...
     variables:
@@ -419,17 +413,17 @@ In the `pboml` document this is how it looks:
 ```
 
 #### `emphasize`
-The `emphasize` field is optional. It is describe by a boolean. If set to `true`, the renderer will emphasize the variable and all its respective values (in a different way than the `is_descriptive`). If this field is absent, it would be the same as if it where set to `false`.
+The `emphasize` field is optional. It is describe by a boolean. If set to `true`, the renderer will emphasize the variable and all its respective values (in a different way than the `is_descriptive`). If this field is absent, it would be the same as if it where set to `false`and no emphasize will be rendered.
 
 #### `is_descriptive`
-The `is_descriptive` field is optional. It is describe by a boolean. If set to `true`, the renderer will emphasize the variable and all its respective values (in a different way than the `emphasize`). If this field is absent, it would be the same as if it where set to `false`. 
+The `is_descriptive` field is optional. It is describe by a boolean. If set to `true`, the renderer will emphasize the variable and all its respective values (in a different way than the `emphasize`). If this field is absent, it would be the same as if it where set to `false`and no emphasize will be rendered. 
 
 ### `content`
 Once the variables have been defined in the [`variables` field](). The content can be added to the `content` field as an element of a [YAML array](https://yaml.org/spec/1.2.2/#21-collections).
 
 The structure of a content object relies entirely on the variable that were defined in the `variables` field. Each field contained in a content object must have have a name that was defines in the `variables` field. Each content object is rendered sequentially from left to right of the table. 
 
-To illustrate, see the [table example](): the values inside the first two colomns (*"Total du gouvernement"* and *"Ministère de la Défense nationale"*) are defined in the table slice as follows:
+To illustrate, see the [table example](): the values inside the first two colomns (*"Total government"* and *"Department of National Defense"*) are defined in the table slice as follows:
 
 ```yaml
 ...
