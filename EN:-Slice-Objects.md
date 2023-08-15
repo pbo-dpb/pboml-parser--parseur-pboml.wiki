@@ -30,7 +30,7 @@ As of version 1.0.0, here is the list of common fields containing its name and i
 |field name|type|optionality|Description|
 |:-:|:-:|:-:|:-:|
 |`id`|String|optional|A string used to uniquely identify a slice object|
-|`type`|String|obligatory|Defines the type of slice
+|`type`|String|required|Defines the type of slice
 |`sources`|Array of Localized String Object|optional|Contains sources relevant to the content of the slice
 |`notes`|Array of Localized String Object|optional|Contains notes relevant to the content of the slice
 |`alts`|Array of Localized String Object|optional|Contains textual descriptions relevant to the content of the slice
