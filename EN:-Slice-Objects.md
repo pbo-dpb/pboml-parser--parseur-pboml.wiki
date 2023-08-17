@@ -1,9 +1,14 @@
 # Slice Objects
-`slices` is one of the root objects found in a `pboml` document (see [Anatomy-of-a-PBOML-document](./EN:-Anatomy-of-a-PBOML-document)). 
 
-`slices` contains an array of content objects (referenced to as slices) that will be sequentially rendered in stack. The order of each individual slice is therefore important.
+|Version added|1.0.0|
+|:-:|:-:|
+
+`slices` is one of the root objects found in a `pboml` document (see [Anatomy-of-a-PBOML-document](./EN:-Anatomy-of-a-PBOML-document)).
+
+The `slices` field contains an array of content objects (referenced to as slices) that will be sequentially rendered in stack. The order of each individual slice is therefore important.
 
 ## Types of slices
+
 As of version 1.0.0, there exists **seven** different slices. Each type of slice has its own special fields, however there are certain fields that are common to all slice types. Here is a list of the different types of slices that can be found in a `pboml` document:
 
 * `markdown`
@@ -24,21 +29,23 @@ As of version 1.0.0, here is the list of common fields containing its name and i
 
 >**The following field are found within all slices excluding the `heading` slice which only uses a subset. For further explanations see [Slice: heading](https://github.com/pbo-dpb/pboml-parser--parseur-pboml/wiki/EN:-Heading-Slice)**
 
-> **For detail on the Localized String Object see [Note on Localized String Object
+> **For details on the Localized String Object see [Note on Localized String Object
 ](./EN:-Anatomy-of-a-PBOML-document#note-on-localized-string-object)**
 
 |field name|type|optionality|Description|
 |:-:|:-:|:-:|:-:|
-|`id`|String|optional|A string used to uniquely identify a slice object|
-|`type`|String|required|Defines the type of slice
-|`sources`|Array of Localized String Object|optional|Contains sources relevant to the content of the slice
-|`notes`|Array of Localized String Object|optional|Contains notes relevant to the content of the slice
-|`alts`|Array of Localized String Object|optional|Contains textual descriptions relevant to the content of the slice
-|`label`|Localized String Object|optional|Contains text that will label the slice
-|`display_label`|boolean|optional|Decides if the text contained in the `label` field will be visible
-|`readonly`|boolean|optional|Decides the editability of the slice object through the `pboml` editor 
-|`referenced_as`|Localized String Object|optional|Defines a slice as a string identity (i.e. `Figure 1.1`)
-|`presentation`|String|optional|Defines the presentation format of the slice (either blanc "", `figure` or `aside`)
+|`id`|String|Optional|A string used to uniquely identify a slice object|
+|`type`|String|Required|Defines the type of slice
+|`sources`|Array of Localized String Object|Optional|Contains sources relevant to the content of the slice
+|`notes`|Array of Localized String Object|Optional|Contains notes relevant to the content of the slice
+|`alts`|Array of Localized String Object|Optional|Contains textual descriptions relevant to the content of the slice
+|`label`|Localized String Object|Optional|Contains text that will label the slice
+|`display_label`|boolean|Optional|Decides if the text contained in the `label` field will be visible
+|`readonly`|boolean|Optional|Decides the editability of the slice object through the `pboml` editor
+|`referenced_as`|Localized String Object|Optional|Defines a slice as a string identity (i.e. `Figure 1.1`)
+|`presentation`|String|Optional|Defines the presentation format of the slice (either blanc "", `figure` or `aside`)
+
+#### Example - `slices` field
 
 Within the `slices` root field, each individual slice could be listed as follows:
 
@@ -88,24 +95,32 @@ slices:
         adipiscing vitae proin sagittis nisl rhoncus.
 ```
 
+## Detailed field description
 
 ### `type`
+
 The `type` field is where the type of slice is defined. Each type of slice has its own _supporting_ fields. However, the value you give to the `type` field defines the siblings field will be included. However, siblings **can always be any of the fields in the [common fields list](#list-of-fields-common-to-all-types-of-slice)** (see [YAML documentation](https://yaml.org/spec/1.2.2/#61-indentation-spaces) for details on the structure).
 
 #### Supported values for the `type` field
+
 As of version 1.0.0, `pboml` documents currently support the following values for the `type` field:
-* `markdown`
-* `heading`
-* `table`
-* `svg`
-* `chart`
-* `kvlist`
-* `bitmap`
+
+|Supported values|Description|
+|:-:|:-:|
+|`markdown`|Markdown slice
+|`heading`|Heading slice
+|`table`| Table slice
+|`svg`| SVG slice
+|`chart`| Chart slice
+|`kvlist`| Key-Value pair slice
+|`bitmap`| Bitmap slice
 
 ### `sources`
-The `souces` field is optional. It can be used to define the different sources related to the content of the markdown slice. The `sources` field contains an array of Localized String Objects. Each String Objects is represented in the supported languages (see [Supported Languages](./EN:-Supported-Languages)).
 
-#### Example
+The `souces` field is optional. It can be used to define the different sources related to the content of the markdown slice. The `sources` field contains an array of Localized String Objects. Each String Objects is represented by its supported languages (see [Supported Languages](./EN:-Supported-Languages)).
+
+#### Example - `sources` field
+
 ```yaml
   - type: markdown
     content:
@@ -129,9 +144,11 @@ The `souces` field is optional. It can be used to define the different sources r
 ```
 
 ### `notes`
+
 The `notes` field is optional. It can be used to add relevant notes related to the content of the markdown slice. The `notes` field contains an array of Localized String Objects. Each String Objects is represented in the supported languages (see [Supported Languages](./EN:-Supported-Languages)).
 
-#### Example
+#### Example - `notes` field
+
 ```yaml
   - type: markdown
     content:
@@ -154,9 +171,11 @@ The `notes` field is optional. It can be used to add relevant notes related to t
 ```
 
 ### `alts`
+
 The `alts` field is optional. It can be used to add textual descriptions related to the content of the markdown slice. The `alts` field contains an array of Localized String Objects. Each String Objects is represented in the supported languages (see [Supported Languages](./EN:-Supported-Languages)).
 
-#### Example
+#### Example - `alts` field
+
 ```yaml
   - type: markdown
     content:
@@ -184,9 +203,11 @@ The `alts` field is optional. It can be used to add textual descriptions related
 ```
 
 ### `label`
+
 The `label` field is optional. It can be used to add a label to a slice. The `label` field contains a Localized String Object. Each String Objects is represented in the supported languages (see [Supported Languages](./EN:-Supported-Languages)).
 
-#### Example
+#### Example - `label` field
+
 ```yaml
 type: markdown
 display_label: true
@@ -203,9 +224,11 @@ content:
 ```
 
 ### `display_label`
+
 The `display_label` field contains a boolean that defines the visibility of the content in `label` field. The `display_label` field is optional, however if absent the default value is `true` therefore displaying the content of the label field. If set to `false`, the content won't be visible on the rendered document, however it will be present in the contents metadata.
 
-#### Example
+#### Example - `display_label` field
+
 ```yaml
 type: markdown
 display_label: true
@@ -222,9 +245,11 @@ content:
 ```
 
 ### `readonly`
+
 The `readonly` field contains a boolean that defines the editability of the slice object through the `pboml` editor. The `readonly` field is optional, however if absent the default value is `false` thus making the slice editable. If set to `true`, the content will only be visible but not editable through the `pboml` editor.
 
 #### Example
+
 ```yaml
 type: markdown
 readonly: true
@@ -242,9 +267,11 @@ content:
 ```
 
 ### `referenced_as`
+
 The `referenced_as` field is optional. It can be used to define a string which will define a slice. It is usually used in `svg`, `tables`. `chart` and `bitmap` slices. The `referenced_as` field contains a Localized String Object. Each String Objects is represented in the supported languages (see [Supported Languages](./EN:-Supported-Languages)).
 
-#### Example
+#### Example - `referenced_as` field
+
 ```yaml
   - type: svg
     presentation: figure
@@ -259,9 +286,17 @@ The `referenced_as` field is optional. It can be used to define a string which w
 ```
 
 ### `presentation`
-The `presentation` field is optional. It can be used to define how the slice will be presentated. The `presentation` field contains a String. As of version 1.0.0, there are three types of values that are supported: blanc `""`, `figure` or `aside`).
 
-#### Example
+The `presentation` field is optional. It can be used to define how the slice will be presentated. The `presentation` field contains a String. As of version 1.0.0, there are three types of values that are supported: blanc `""`, `figure` or `aside`.
+
+|Supported values|Description|
+|:-:|:-:|
+|`""`|Add no background to the slice
+|`figure`| Adds a unique background color to the slice
+|`table`| Adds a unique background color to the slice
+
+#### Example - `presentation` field
+
 ```yaml
   - type: svg
     presentation: figure
