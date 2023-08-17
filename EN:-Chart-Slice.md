@@ -1,49 +1,52 @@
 # Chart slice
 
-The chart slice is used to display charts in a `pboml` document.
+|Version added|1.0.0|
+|:-:|:-:|
+
+The chart slice is used to display charts in a `pboml` document. It is functionally similar to the [table slice](./EN:-Table-Slice).
 
 ## List of fields
 
 The list of valid field are all included in the [List of fields common to all types of slice](./EN:-Slice-Objects#list-of-fields-common-to-all-types-of-slice).
 
-### List of fields unique to the table slice
+### List of fields unique to the chart slice
 
 |field name|type|optionality|Description|
 |:-:|:-:|:-:|:-:|
-|`type`|String|Obligatory|Set to `chart`
-|`datatable`|YAML object|Obligatory only if the `arraytable` field is absent|Contains the same fields as in the `table` slice but with a few exceptions
-|`arraytable`|YAML object|Obligatory only if the `datatable` field is absent|**Suppported in version 1.0.0 but will be deprecated in later versions**
+|`type`|String|Required|Must be set to `chart`
+|`datatable`|YAML object|Required only if the `arraytable` field is absent|Contains the same fields as in the `table` slice but with a few exceptions
+|`arraytable`|YAML object|Required only if the `datatable` field is absent|**Suppported in version 1.0.0 but will be deprecated in later versions**
 
-## Field descriptions
+## Detailed Field description - `datatable`
 
-### `datatable`
+As mentionned, the chart slice is very similar to the table slice. The `datatable` field contains the same field as in the [table slice](Link_to_vars_table).
 
-The chart slice is very similar to the table slice. The `datatable` field contains the same field as in the table slice.
+### List of fields under `datatable`
 
 |field name|type|optionality|Description|
 |:-:|:-:|:-:|:-:|
-|`variables`|YAML Object|Obligatory|Same as the `variables` field of the [table slice]() but with special fields used to personalize the chart display
-|`content`|YAML Object|Obligatory|Same as the `content` field of the [table slice]() but with special fields used to personalize the chart display
+|`variables`|YAML Object|Required|Same as the `variables` field of the [table slice](./EN:-Table-Slice#list-of-fields-unique-to-the-table-slice) but with special fields used to personalize the chart display
+|`content`|YAML Object|Required|Same as the `content` field of the [table slice](./EN:-Table-Slice#list-of-fields-unique-to-the-table-slice) but with special fields used to personalize the chart display
 |`state`|YAML Object||?
 
-#### `variables`
+### `variables`
 
-As mentionned before, the `variables` field serve the same purpose as the `variables` field of the table slice. This field contains variable objects that also represent an element of the $y$ axis (the stub of the table). These two variable object share the same fields, however the variable object contained in the chart slice has additional fields that allow the renderer to personalize the type of visualisation.
+As mentionned before, the `variables` field serve the same purpose as the `variables` field of the table slice (see [Table slice - variable object](./EN:-Table-Slice#variables)). This field contains variable objects that also represent an element of the $y$ axis (the stub of the table). These two variable object share the same fields, however the variable object contained in the chart slice has additional fields that allow the renderer to personalize the type of visualisation.
 
-Here is a list of the additional fields:
+#### List of additional fields for the Variable Object unique to the chart slice
 
-##### List of additional fields for the Variable Object unique to the chart slice
+>**This table extends: [Table slice - List of valid fields for a variable object](./EN:-Table-Slice#list-of-valid-field-for-a-variable-object)**
 
 |field name|type|optionality|Description|
 |:-:|:-:|:-:|:-:|
 |`is_time`|Boolean|Optional|Defines if the $y$ axis represents time; Defaults to `false`
 |`emphasis`|Boolean|Optional|adds emphasis to the variable on the graph.
 |`skip_chart`|Boolean|Optional|Defines if the variable is to be visualised on the chart or not. In all cases the variable will be visualised on the rendered table under the chart; Defaults to `true`
-|`chart_type`|String|Obligatory|Defines how the variable will be graphed. As of version 1.0.0, only the following values are allowed: `bar` for Bar charts; `line` for Line charts; and, `scatter` for Scatter charts.
+|`chart_type`|String|Required|Defines how the variable will be graphed. As of version 1.0.0, only the following values are allowed: `bar` for Bar charts; `line` for Line charts; and, `scatter` for Scatter charts.
 |`stack`|String|Optional|??
 |`tension`|String|Optional|If `tension` is set to `monotone` and the `chart_type` is set to `line`. the line will be smoothed out
 
-So a variable is structured as such:
+#### Datatable Variable Object Structure
 
 ```yaml
         {variable_name}:
@@ -67,25 +70,52 @@ So a variable is structured as such:
           tension: {number between 0 and 1}
 ```
 
-#### `content`
+#### `is_time`
 
-The `content` field follows the same pattern as the `content` field of the table slice: its only once the variables have been defined in the variables field that the content can be added to `content`; the structure of a content object still relies entirely on the variable that were defined in the variables field (See [Table Slice]() for more examples).
+The `is_time` field is optional. It is described by a boolean. If set to `true`, the rendered will treat the $y$ as a datetime field. This field defaults to `false` if absent.
 
-The content objects represent elements of the $x$ axis. it has additional fields not found in the table slice:.
+#### `emphasis`
 
-##### List of additional fields for the Content Object unique to the chart slice
+The `emphasis` field is optional. It is described by a boolean. If set to `true`, the variable will be emphasised across the chart. If absent, this field defaults to `false`.
+
+#### `skip_chart`
+
+The `skip_chart` field is optional. It is described by a boolean. If set to `true`, the variable not be displayed in the chart, but will remain in the rendered table below. If absent, it defaults to false.
+
+#### `chart_type`
+
+The `chart_type` field is required in order to indicate to the renderer the graphing method to be used for this variable. As of version 1.0.0, only the following values are allowed: `bar` for Bar charts; `line` for Line charts; and, `scatter` for Scatter charts.
+
+#### `stack`
+
+??
+
+#### `tension`
+
+The `skip_chart` field is optional. It is described by a boolean. As of version 1.0.0, the only valid value is `monotone`. This value **only works** if `chart_type` is set to `line`.
+
+### `content`
+
+The `content` field follows the same pattern as the `content` field of the table slice: its only once the variables have been defined in the variables field that the content can be added to `content`; the structure of a content object still relies entirely on the variable that were defined in the variables field (See [Table Slice](./EN:-Table-Slice#list-of-valid-field-for-a-variable-object) for more examples).
+
+The content objects represent elements of the $x$ axis. it has additional fields not found in the table slice:
+
+#### List of additional fields for the Content Object unique to the chart slice
+
+>**This table extends what is found in the content object structure shown [here](./EN:-Table-Slice#content)**
 
 |field name|type|optionality|Description|
 |:-:|:-:|:-:|:-:|
 |`emphasis`|Boolean|Optional|Adds emphasis to the content. Defaults to `false`
 |`skip_chart`|Boolean|Optional|Defines if the variable is to be visualised on the chart or not.  . In all cases the variable will be visualised on the rendered table under the chart.
-|`tension`|Float|Optional|Allows to add smoothness to the graph with a number between $`0`$ for no smoothness to $`1`$ for complete smoothness.
 
-### `arraytable`
+## Detailed Field description - `arraytable`
 
-The `arraytable` field can be used instead of the `datatable` field to represent the chart. As of version 1.0.0, `arraytable` are still supported, but it will be deprecated in later versions.
+### List of fields under `arraytable`
 
-Here's an example of a arraytable:
+`datatable` is the prefered method for representing a chart slice, however `arraytable` field can also be used instead to represent a chart slice.
+
+Here's an example of an `arraytable`:
 
 ```yaml
 slices:
