@@ -1,18 +1,23 @@
 # Annotations
 
-One of the root field of a `pboml` document is the `annotations` field. That field contains an array of Annotation Objects. Here is an example of a the annotation field.
+|Version added|1.0.0|
+|:-:|:-:|
+
+One of the root field of a `pboml` document is the `annotations` field. That field contains an array of Annotation Objects.
 
 ## Anatomy of an Annotation Object
 
-### List of fields
+### List of fields of an Annotation Object
 
 As of version 1.0.0, here is the list of fields contained in each annotation:
 
 |field name|type|optionality|Description|
 |:-:|:-:|:-:|:-:|
-|`id`|String|obligatory|A string used to uniquely identifie an Annotation Object|
-|`content_type`|String|obligatory|Defines the annotation's editing format
-|`content`|Localized String Object|obligatory|Contains the annotation. Rendered differently depending on the value of the `content_type` field
+|`id`|String|Required|A string used to uniquely identifie an Annotation Object|
+|`content_type`|String|Required|Defines the annotation's editing format
+|`content`|Localized String Object|Required|Contains the annotation. Rendered differently depending on the value of the `content_type` field
+
+#### Example - `annotations` field
 
 Within the `annotations` root field, each individual annotation could be listed as follows:
 
@@ -70,13 +75,15 @@ annotations:
         2023-2024](https://www.canada.ca/fr/secretariat-conseil-tresor/services/depenses-prevues/budgets-supplementaires/budget-supplementaire-depenses-a-2023-2024.html).
 ```
 
-## Field descriptions
+## Detailed field description
 
 ### `id`
-The `id` field represents a string that will uniquely identify the annotation so that it can be reference elsewhere in the `pboml` document. If two annotation have the same `id`, an error might occur. 
+
+The `id` field represents a string that will uniquely identify the annotation so that it can be reference elsewhere in the `pboml` document. If two annotation have the same `id`, an error might occur.
 
 #### Examples
-Here the annotation with an `id: 1` is reference in the [markdown slice]() with the string `[^1]`.
+
+Here the annotation with an `id: 1` is reference in the [markdown slice](./EN:-Markdown-Slice) with the string `[^1]`.
 
 ```yaml
 pboml:
@@ -113,7 +120,7 @@ annotations:
         vieillesse_](https://laws-lois.justice.gc.ca/fra/lois/o-9/).
 ```
 
-Here the annotation with an `id: abc` is reference in the [markdown slice]() with the string `[^abc]`.
+Here the annotation with an `id: abc` is reference in the [markdown slice](./EN:-Markdown-Slice) with the string `[^abc]`.
 
 ```yaml
 pboml:
@@ -186,17 +193,22 @@ annotations:
 ```
 
 ### `content_type`
+
 The `content_type` field is used to define the type of rendering engine to use to render what string content of the `content` field. As of version 1.0.0 of `pboml`, there are currently two supported content types: `markdown` and `bibtex`. For more details on both, you can visite these ressources:
+
 * [Markdown Guide](https://www.markdownguide.org/)
 * [Bibtext Guide](https://www.overleaf.com/learn/latex/Bibliography_management_with_bibtex)
 
 ### `content`
-The `content` field of an annotation object contains a localized text object to describe the text in several languages. For detail on the Localized String Object see [Note on Localized String Object](./EN:-Anatomy-of-a-PBOML-document#note-on-localized-string-object). As mentionned before, the content is rendered differently depending on [content type](). Below are example for each content type.
 
-#### Examples
+The `content` field of an annotation object contains a localized text object to describe the text in several languages. For detail on the Localized String Object see [Note on Localized String Object](./EN:-Anatomy-of-a-PBOML-document#note-on-localized-string-object). As mentionned before, the content is rendered differently depending on the content type. Below are example for each content type.
+
+#### Examples - `content` field
 
 ##### Markdown example
+
 Here is an example with the `markdown` content type:
+
 ```yaml
 pboml:
   version: 1.0.0
@@ -235,6 +247,7 @@ annotations:
 ##### Bibtex example
 
 Here is an example with the `bibtext` content type:
+
 ```yaml
 pboml:
   version: 1.0.0
