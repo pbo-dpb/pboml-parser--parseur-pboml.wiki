@@ -90,7 +90,7 @@ The `content` field stores the main image that will be stored in the bitmap slic
 
 ### `thumbnails`
 
-The `thumbnail` field like the `content` field contains a Localized Object for each supported language. Each supported language has the same set of fields used to represent the different types of images. Here is the followed naming convension:
+The `thumbnail` field like the `content` field contains a Localized Object for each supported language. Each supported language has the same set of fields used to represent the different types of images. A renderer - such as the HTML renderer - could use these declinations to render [responsive images](https://developer.mozilla.org/en-US/docs/Learn/HTML/Multimedia_and_embedding/Responsive_images). Here is the followed naming convention:
 
 |Images size aliases|Pixel resolution aliases|File format aliases|
 |:-:|:-:|:-:|
@@ -104,11 +104,11 @@ So the format for the field names is:
 
 All image declinations are optional. The renderer will only use those variations that are present. The renderer could also use only certain variations or, in the case of an HTML renderer, offer the browser only some of the variations, depending on the circumstances.
 
-For example, the object above will be rendered in HTML as follows:
+For example, the object above will could be rendered in HTML as follows:
 
 ```html
 
-<a href="https://example.com/images/original_en.png" target="_blank" class="flex items-center justify-center">
+<a href="https://example.com/images/original_en.png" target="_blank">
    <picture>
       <source type="image/webp" srcset="https://example.com/images/w608_1x_en.webp 1x, https://example.com/images/w608_2x_en.webp 2x" media="(max-width: 640px)">
       <source type="image/png" srcset="https://example.com/images/w608_1x_en.png 1x, https://example.com/images/w608_2x_en.png 2x" media="(max-width: 640px)">
