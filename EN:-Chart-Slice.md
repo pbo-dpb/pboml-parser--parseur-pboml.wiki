@@ -14,8 +14,8 @@ The list of valid field are all included in the [List of fields common to all ty
 |field name|type|optionality|Description|
 |:-:|:-:|:-:|:-:|
 |`type`|String|Required|Must be set to `chart`
-|`datatable`|YAML object|Required only if the `arraytable` field is absent|Contains the same fields as in the `table` slice but with a few exceptions
-|`arraytable`|YAML object|Required only if the `datatable` field is absent|**Suppported in version 1.0.0 but will be deprecated in later versions**
+|`datatable`|YAML object|Required only if the `arraytable` field is absent|A data structure similar to the one of a `table` slice (with enhancements)
+|`arraytable`|YAML object|Required only if the `datatable` field is absent|A simple array based data structure
 
 ## Detailed Field description - `datatable`
 
@@ -107,7 +107,20 @@ The content objects represent elements of the $x$ axis. it has additional fields
 
 ### List of fields under `arraytable`
 
-`datatable` is the prefered method for representing a chart slice, however `arraytable` field can also be used instead to represent a chart slice.
+`datatable` is the preferred method for representing a chart slice, however `arraytable` field can also be used instead to represent a very simple data structures. The `arraytable` reprsents data as an array of arrays, where the first array provides the definition of the following ones.
+
+```
+[
+    ["Topping", "Slices"],
+    ["Mushroom", 3],
+    ["Onions", 1],
+    ["Olives", 1], 
+    ["Zucchini", 1],
+    ["Pepperoni", 2]
+]
+```
+
+Localization of this table is possible through the `strings` object: any substring in the arraytable that matches a key in that object will be substituted by the value for the current rendering language.
 
 Here's an example of an `arraytable`:
 
@@ -203,3 +216,5 @@ slices:
             _previous_projection_: Projection précédente (mars 2022)
             _new_projection_: Nouvelle projection (oct. 2022)
 ```
+
+Documentation of this alternative data format can be found in the [ArrayTable model source code](https://github.com/pbo-dpb/pboml-parser--parseur-pboml/blob/main/src/models/contents/ArrayTable/ArrayTable.js).
