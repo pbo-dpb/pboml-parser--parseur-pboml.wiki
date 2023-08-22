@@ -43,7 +43,7 @@ As of version 1.0.0, here is the list of common fields containing its name and i
 |`display_label`|boolean|Optional|Decides if the text contained in the `label` field will be visible
 |`readonly`|boolean|Optional|Decides the editability of the slice object through the `pboml` editor
 |`referenced_as`|Localized String Object|Optional|Defines a slice as a string identity (i.e. `Figure 1.1`)
-|`presentation`|String|Optional|Defines the presentation format of the slice (either blanc "", `figure` or `aside`)
+|`presentation`|String|Optional|Defines the presentation format of the slice (either blank "", `figure` or `aside`)
 
 #### Example - `slices` field
 
@@ -287,13 +287,13 @@ The `referenced_as` field is optional. It can be used to define a string which w
 
 ### `presentation`
 
-The `presentation` field is optional. It can be used to define how the slice will be presentated. The `presentation` field contains a String. As of version 1.0.0, there are three types of values that are supported: blanc `""`, `figure` or `aside`.
+The `presentation` field is optional. It can be used to define how the slice relates to the main document. Practically speaking, this field determines the visual appearance of a slice and how it is inserted in the document's flow. The `presentation` field contains a String. As of version 1.0.0, there are three types of values that are supported: falsy (null, false, absent or a blank string `""`), `figure` or `aside`.
 
 |Supported values|Description|
 |:-:|:-:|
-|`""`|Add no background to the slice
-|`figure`| Adds a unique background color to the slice
-|`table`| Adds a unique background color to the slice
+|`""`| Slice is presented inline as an integral part of the document (default)
+|`figure`| Content is a figure or another type of content directly related - but separate - from the main document
+|`aside`| The slice's content is only indirectly related to the document's main content - presented as a blue box by the renderer
 
 #### Example - `presentation` field
 
