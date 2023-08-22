@@ -43,7 +43,6 @@ As mentionned before, the `variables` field serve the same purpose as the `varia
 |`emphasis`|Boolean|Optional|adds emphasis to the variable on the graph.
 |`skip_chart`|Boolean|Optional|Defines if the variable is to be visualised on the chart or not. In all cases the variable will be visualised on the rendered table under the chart; Defaults to `true`
 |`chart_type`|String|Required|Defines how the variable will be graphed. As of version 1.0.0, only the following values are allowed: `bar` for Bar charts; `line` for Line charts; and, `scatter` for Scatter charts.
-|`stack`|String|Optional|??
 |`tension`|String|Optional|If `tension` is set to `monotone` and the `chart_type` is set to `line`. the line will be smoothed out
 
 #### Datatable Variable Object Structure
@@ -66,7 +65,6 @@ As mentionned before, the `variables` field serve the same purpose as the `varia
           unit:
             en: {units_used}
             fr: {units_used}
-          stack: null
           tension: {number between 0 and 1}
 ```
 
@@ -85,10 +83,6 @@ The `skip_chart` field is optional. It is described by a boolean. If set to `tru
 #### `chart_type`
 
 The `chart_type` field is required in order to indicate to the renderer the graphing method to be used for this variable. As of version 1.0.0, only the following values are allowed: `bar` for Bar charts; `line` for Line charts; and, `scatter` for Scatter charts.
-
-#### `stack`
-
-??
 
 #### `tension`
 
