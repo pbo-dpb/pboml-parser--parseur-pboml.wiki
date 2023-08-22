@@ -26,60 +26,60 @@ Many of those fields are included already in the [List of fields common to all t
     label: {}
     content:
       en: >-
-        https://arandomwebsite/images/faaa1d6b8e0ee2ff5b92acf0945b3515c22562bb6f2cc0fc8de58578f1127b0d
+        https://example.com/images/original_en.png
       fr: >-
-        https://arandomwebsite/images/61974ab97d70243584ccf36027f7f45558eed613b6b6e299b763ef80d8f6cdbb
+        https://example.com/images/original_fr.png
     thumbnails:
       en:
         sm_1x_webp: >-
-          https://arandomwebsite/images/328cf40c8401a6b33d52dbb27163c87b032350805e46585c7450e84d7a908118
+          https://example.com/images/w608_1x_en.webp
         sm_1x_png: >-
-          https://arandomwebsite/images/feb45d0ef8c68a4e74a86e0e9dae1f321dd65395a462b53893aac437bc42851a
+          https://example.com/images/w608_1x_en.png
         sm_2x_webp: >-
-          https://arandomwebsite/images/bb21c39fd13d75cff3833c36f0ae7157522c505cd9b84a884e69f621dd57dd47
+          https://example.com/images/w608_2x_en.webp
         sm_2x_png: >-
-          https://arandomwebsite/images/314cba24b3ded7d8dcc89afb7bb0252e21ec5d5efa667eb1991c44db6be0d29f
+          https://example.com/images/w608_2x_en.png
         md_1x_webp: >-
-          https://arandomwebsite/images/8e393c36d4587665ceeb556fe725b117e8f2d6ef7815701818b78ad9f7a661c7
+          https://example.com/images/w704_1x_en.webp
         md_1x_png: >-
-          https://arandomwebsite/images/4ec2cd3fad457b62181b7cc90639b3d4cf9537233a782c111f113a8c11252f41
+          https://example.com/images/w704_1x_en.png
         md_2x_webp: >-
-          https://arandomwebsite/images/c4bd605f2d8fe552a75678726f6d2e862f6adcf75809945e69fb930c4697c488
+          https://example.com/images/w704_2x_en.webp
         md_2x_png: >-
-          https://arandomwebsite/images/40f8fb0549b1b3db0495594cdc407984ce6bbb5228fda19a873269891eb48866
+          https://example.com/images/w704_2x_en.png
         lg_1x_webp: >-
-          https://arandomwebsite/images/46f26c4d9b972de27988bf1a5b5f08fdc3ed48ac7468e3b389b37e8bd52587b6
+          https://example.com/images/w960_1x_en.webp
         lg_1x_png: >-
-          https://arandomwebsite/images/d5d8772f81c42fdcc3ee9c3efcdd915aa5490444caf9c6d344f4ee96cd1ff566
+          https://example.com/images/w960_1x_en.png
         lg_2x_webp: >-
-          https://arandomwebsite/images/84206dc22dff82ca5e0b108146648f2e8fb5bd539f6ba5ba8e2cdba8b495dc23
+          https://example.com/images/w960_2x_en.webp
         lg_2x_png: >-
-          https://arandomwebsite/images/8bc34fb0e4da3c8eafd5a5f867f3542d5ddfa3bf0053b3596592fb0bf3d1b0cc
+          https://example.com/images/w960_2x_en.png
       fr:
         sm_1x_webp: >-
-          https://arandomwebsite/images/0ef518bed4a895b1f21c2b0b2bb1a3d6ff47a9d539993d55d4140fc080defbae
+          https://example.com/images/w608_1x_fr.webp
         sm_1x_png: >-
-          https://arandomwebsite/images/e3a386275bcf0e1b58913c35a75b167737da9a5e750abc822c51588b2556c000
+          https://example.com/images/w608_1x_fr.png
         sm_2x_webp: >-
-          https://arandomwebsite/images/9a0f3a25d0bff538225ef9ec388c445bc24059aa9c37295b21b0e3eeaac4ee32
+          https://example.com/images/w608_2x_fr.webp
         sm_2x_png: >-
-          https://arandomwebsite/images/aa6bf5aa9ffd46bfb7fc65105a1fb5accfd8c3d2cc79f911686fca30afd2ddc9
+          https://example.com/images/w608_2x_fr.png
         md_1x_webp: >-
-          https://arandomwebsite/images/8e22b79ecdf9742cc3eb4690517f5f2d73500d0351b3102549ccd28d7b5ccd5e
+          https://example.com/images/w704_1x_fr.webp
         md_1x_png: >-
-          https://arandomwebsite/images/ac85f062b13174411e3ddd48b742000f1450d308b8e0dd6694575ef74b4d2dc2
+          https://example.com/images/w704_1x_fr.png
         md_2x_webp: >-
-          https://arandomwebsite/images/c994d70fa86b99231602b47c452dd5d41415171595630fbed2d25751e79def71
+          https://example.com/images/w704_2x_fr.webp
         md_2x_png: >-
-          https://arandomwebsite/images/57e11d2636f3d0eafc45c99b82faf30c2a183018fe41d065b0c2f3e5b7402201
+          https://example.com/images/w704_2x_fr.png
         lg_1x_webp: >-
-          https://arandomwebsite/images/18744ed6087fdb7d8da769267c077b9f98801e67b0a48b16cc7f2ef6e68cd914
+          https://example.com/images/w960_1x_fr.webp
         lg_1x_png: >-
-          https://arandomwebsite/images/c64872e912024b26939ba262e447bf2ca7843b9d0a6302f5b07b23f52c0fc294
+          https://example.com/images/w960_1x_fr.png
         lg_2x_webp: >-
-          https://arandomwebsite/images/610b1f98b3e2927fb882c59a86ba40fd57df79cfdbaab25817df24aabc3fedf4
+          https://example.com/images/w960_2x_fr.webp
         lg_2x_png: >-
-          https://arandomwebsite/images/73ff986aa3fb311855e2b1f436324d3a5edad9390cee64f3f5de7f8cb8bdf835
+          https://example.com/images/w960_2x_fr.png
 ```
 
 ## Detailed field description
@@ -96,10 +96,28 @@ The `thumbnail` field like the `content` field contains a Localized Object for e
 |:-:|:-:|:-:|
 |sm small|1x: 1 point = 1 pixel|`webp`
 |md: medium| 2x: 2 points = 4 pixels|`png`
-|lg: large|3x: 3 points = 9 pixels
+|lg: large|3x: 3 points = 9 pixels|`jpeg`
 
 So the format for the field names is:
 
 `{Images size aliases}_{Pixel resolution aliases}_{File format aliases}`
 
-Not all fields necessarily need to be filed out, however since the purpose of those fields is to increase accessibility for that image, it is recommended to fill as much of them out.
+All image declinations are optional. The renderer will only use those variations that are present. The renderer could also use only certain variations or, in the case of an HTML renderer, offer the browser only some of the variations, depending on the circumstances.
+
+For example, the object above will be rendered in HTML as follows:
+
+```html
+
+<a href="https://example.com/images/original_en.png" target="_blank" class="flex items-center justify-center">
+   <picture>
+      <source type="image/webp" srcset="https://example.com/images/w608_1x_en.webp 1x, https://example.com/images/w608_2x_en.webp 2x" media="(max-width: 640px)">
+      <source type="image/png" srcset="https://example.com/images/w608_1x_en.png 1x, https://example.com/images/w608_2x_en.png 2x" media="(max-width: 640px)">
+      <source type="image/webp" srcset="https://example.com/images/w704_1x_en.webp 1x, https://example.com/images/w704_2x_en.webp 2x" media="(max-width: 768px)">
+      <source type="image/png" srcset="https://example.com/images/w704_1x_en.png 1x, https://example.com/images/w704_2x_en.png 2x" media="(max-width: 768px)">
+      <source type="image/webp" srcset="https://example.com/images/w960_1x_en.webp 1x, https://example.com/images/w960_2x_en.webp 2x">
+      <source type="image/png" srcset="https://example.com/images/w960_1x_en.png 1x, https://example.com/images/w960_2x_en.png 2x">
+      <img src="https://example.com/images/original_en.png" fetchpriority="low" loading="lazy">
+   </picture>
+</a>
+
+```
