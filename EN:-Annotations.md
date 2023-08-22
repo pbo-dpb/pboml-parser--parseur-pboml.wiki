@@ -14,8 +14,8 @@ As of version 1.0.0, here is the list of fields contained in each annotation:
 |field name|type|optionality|Description|
 |:-:|:-:|:-:|:-:|
 |`id`|String|Required|A string used to uniquely identifie an Annotation Object|
-|`content_type`|String|Required|Defines the annotation's editing format
-|`content`|Localized String Object|Required|Contains the annotation. Rendered differently depending on the value of the `content_type` field
+|`content_type`|String|Required|Defines the annotation's format
+|`content`|Localized String Object|Required| Annotation content. Rendered differently depending on the value of the `content_type` field
 
 #### Example - `annotations` field
 
@@ -79,37 +79,20 @@ annotations:
 
 ### `id`
 
-The `id` field represents a string that will uniquely identify the annotation so that it can be reference elsewhere in the `pboml` document. If two annotation have the same `id`, an error might occur.
+The `id` field represents a unique string that will uniquely identify the annotation so that it can be reference elsewhere in the `pboml` document. Currently this `id` will be rendered as a visible footnote anchor by the HTML renderer.
+
+Even though it is customary to use incremental numbers as the id of an array of annotations, letter (case sensitive), non-incremental, underscore and hyphens could also be used (see second example below).
 
 #### Examples
-
-Here the annotation with an `id: 1` is reference in the [markdown slice](./EN:-Markdown-Slice) with the string `[^1]`.
 
 ```yaml
 pboml:
   version: 1.0.0
-document:
-  id: EXAMPLE-123456
-  release_date: '2022-11-17T13:00:00.000Z'
-  title:
-    en: A Short Example Document
-    fr: Un court document d'exemple
-  type:
-    en: PBOML Documentation Series
-    fr: Série de documentation PBOML
-  copyright:
-    en: © Lorem Ipsum, 2022
-    fr: © Lorem Ipsum, 2022
 slices:
   - type: markdown
-    readonly: false
-    display_label: true
-    label:
-      en: First slice of this document
-      fr: Première tranche de ce document
     content:
-      en: "Here I reference the annotation with an id of 1 [^1]."
-      fr: "Ici j'ai référencé l'annotation avec l'id de 1 [^1]."
+      en: "For more information, see the _Old Age Security Act_.[^1]"
+      fr: "Pour plus d'information, voir la _Loi sur la sécurité de la vieillesse_[^1]."
 annotations:
   - id: 1
     content_type: markdown
@@ -120,70 +103,17 @@ annotations:
         vieillesse_](https://laws-lois.justice.gc.ca/fra/lois/o-9/).
 ```
 
-Here the annotation with an `id: abc` is reference in the [markdown slice](./EN:-Markdown-Slice) with the string `[^abc]`.
 
 ```yaml
 pboml:
   version: 1.0.0
-document:
-  id: EXAMPLE-123456
-  release_date: '2022-11-17T13:00:00.000Z'
-  title:
-    en: A Short Example Document
-    fr: Un court document d'exemple
-  type:
-    en: PBOML Documentation Series
-    fr: Série de documentation PBOML
-  copyright:
-    en: © Lorem Ipsum, 2022
-    fr: © Lorem Ipsum, 2022
 slices:
   - type: markdown
-    readonly: false
-    display_label: true
-    label:
-      en: First slice of this document
-      fr: Première tranche de ce document
     content:
-      en: "Here I reference the annotation with an id of 1 [^abc]."
-      fr: "Ici j'ai référencé l'annotation avec l'id de 1 [^abc]."
+      en: "For more information, see the _Old Age Security Act_.[^OASA-LSV]."
+      fr: "_Loi sur la sécurité de la vieillesse_[^OASA-LSV]."
 annotations:
-  - id: abc
-    content_type: markdown
-    content:
-      en: '[_Old Age Security Act_](https://laws-lois.justice.gc.ca/eng/acts/O-9/).'
-      fr: >-
-        [_Loi sur la sécurité de la
-        vieillesse_](https://laws-lois.justice.gc.ca/fra/lois/o-9/).
-```
-
-```yaml
-pboml:
-  version: 1.0.0
-document:
-  id: EXAMPLE-123456
-  release_date: '2022-11-17T13:00:00.000Z'
-  title:
-    en: A Short Example Document
-    fr: Un court document d'exemple
-  type:
-    en: PBOML Documentation Series
-    fr: Série de documentation PBOML
-  copyright:
-    en: © Lorem Ipsum, 2022
-    fr: © Lorem Ipsum, 2022
-slices:
-  - type: markdown
-    readonly: false
-    display_label: true
-    label:
-      en: First slice of this document
-      fr: Première tranche de ce document
-    content:
-      en: "Here I reference the annotation with an id of 1 [^2]."
-      fr: "Ici j'ai référencé l'annotation avec l'id de 1 [^2]."
-annotations:
-  - id: 2
+  - id: "OASA-LSV"
     content_type: markdown
     content:
       en: '[_Old Age Security Act_](https://laws-lois.justice.gc.ca/eng/acts/O-9/).'
@@ -212,25 +142,8 @@ Here is an example with the `markdown` content type:
 ```yaml
 pboml:
   version: 1.0.0
-document:
-  id: EXAMPLE-123456
-  release_date: '2022-11-17T13:00:00.000Z'
-  title:
-    en: A Short Example Document
-    fr: Un court document d'exemple
-  type:
-    en: PBOML Documentation Series
-    fr: Série de documentation PBOML
-  copyright:
-    en: © Lorem Ipsum, 2022
-    fr: © Lorem Ipsum, 2022
 slices:
   - type: markdown
-    readonly: false
-    display_label: true
-    label:
-      en: First slice of this document
-      fr: Première tranche de ce document
     content:
       en: "Here I reference the annotation with an id of 1 using markdown [^1]."
       fr: "Ici j'ai référencé l'annotation avec l'id de 1 en utilisant markdown [^1]."
@@ -251,25 +164,8 @@ Here is an example with the `bibtext` content type:
 ```yaml
 pboml:
   version: 1.0.0
-document:
-  id: EXAMPLE-123456
-  release_date: '2022-11-17T13:00:00.000Z'
-  title:
-    en: A Short Example Document
-    fr: Un court document d'exemple
-  type:
-    en: PBOML Documentation Series
-    fr: Série de documentation PBOML
-  copyright:
-    en: © Lorem Ipsum, 2022
-    fr: © Lorem Ipsum, 2022
 slices:
   - type: markdown
-    readonly: false
-    display_label: true
-    label:
-      en: First slice of this document
-      fr: Première tranche de ce document
     content:
       en: "Here I reference the annotation with an id of 1 using bibtex [^abc]."
       fr: "Ici j'ai référencé l'annotation avec l'id de 1 en utilisant bibtex [^abc]."
