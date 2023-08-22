@@ -3,7 +3,7 @@
 |Version added|1.0.0|
 |:-:|:-:|
 
-The SVG slice is used to display svg object in the `pboml` document.
+The SVG slice is used to store a Scalable Vector Graphic (svg) object in the `pboml` document.
 
 ## List of fields
 
@@ -40,7 +40,7 @@ As of version 1.0.0, here is the list of fields that can be found in an SVG slic
 
 ### `type`
 
-In the case of the SCG slice, this field must always be set to `svg` to allow the parser to render the content correctly.
+In the case of the SVG slice, this field must always be set to `svg` to allow the parser to render the content correctly.
 
 #### Example - `type` field
 
@@ -50,7 +50,9 @@ In the case of the SCG slice, this field must always be set to `svg` to allow th
 
 ### `content`
 
-This field contains the actual svg element. This field is obligatory to have in order to proprely render the svg slice on the final document. An invalide svg will might create errors on the final document. The content is represented as an svg element. For more detail on what an svg is, see [this article](https://www.adobe.com/ca/creativecloud/file-types/image/vector/svg-file.html#:~:text=Scalable%20Vector%20Graphics%20(SVG)%20is,and%20lines%20on%20a%20grid.) by Adobe.
+This field contains the actual raw svg element as a multiline string. An invalid *svg* might create errors on the final document.
+
+> :warning: When using this project's HTML renderer and editor, the svg string will be injected as is, without being escaped or filtered, in the body of the editor and the rendered PBOML Document. This could allow for cross-site scripting attacks. It is imperative that only trusted content be displayed and/or effective content security policies (CSP) be enforced by the page wrapping this project's element.
 
 #### Example - `content` field
 
