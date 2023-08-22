@@ -24,34 +24,12 @@ Within the `annotations` root field, each individual annotation could be listed 
 ```yaml
 pboml:
   version: 1.0.0
-document:
-  id: EXAMPLE-123456
-  release_date: '2022-11-17T13:00:00.000Z'
-  title:
-    en: A Short Example Document
-    fr: Un court document d'exemple
-  type:
-    en: PBOML Documentation Series
-    fr: Série de documentation PBOML
-  copyright:
-    en: © Lorem Ipsum, 2022
-    fr: © Lorem Ipsum, 2022
 slices:
   - type: markdown
-    readonly: false
-    display_label: true
-    label:
-      en: First slice of this document
-      fr: Première tranche de ce document
     content:
       en: "Here I reference the annotation with an id of 1 [^1]."
       fr: "Ici j'ai référencé l'annotation avec l'id de 1 [^1]."
   - type: markdown
-    readonly: false
-    display_label: true
-    label:
-      en: Second slice of this document
-      fr: Deuxième tranche de ce document
     content:
       en: "Here I reference the annotation with an id of 2 [^2]."
       fr: "Ici j'ai référencé l'annotation avec l'id de 2 [^2]."    
@@ -85,6 +63,8 @@ Even though it is customary to use incremental numbers as the id of an array of 
 
 #### Examples
 
+##### Numeric ID
+
 ```yaml
 pboml:
   version: 1.0.0
@@ -103,6 +83,7 @@ annotations:
         vieillesse_](https://laws-lois.justice.gc.ca/fra/lois/o-9/).
 ```
 
+##### String ID
 
 ```yaml
 pboml:
