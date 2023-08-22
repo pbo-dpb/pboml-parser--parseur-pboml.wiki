@@ -448,7 +448,7 @@ The `emphasize` field is optional. It is describe by a boolean. If set to `true`
 
 #### `is_descriptive`
 
-The `is_descriptive` field is optional. It is described by a boolean. Think of descriptive variables as a private key column on a relational database's table. If set to `true`, the renderer will render the content of that variable as a `<th />` cell.
+The `is_descriptive` field is optional. It is described by a boolean. Think of descriptive variables as a primary key column on a relational database's table. If set to `true`, the renderer will render the content of that variable as a `<th />` cell.
 
 ### `content`
 
