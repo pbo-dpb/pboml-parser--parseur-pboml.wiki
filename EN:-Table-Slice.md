@@ -1,5 +1,7 @@
 # Table Slice
 
+The table slice is used to display structured data in a tabular format within a PBOML document. It is ideal for presenting information that requires rows and columns.
+
 |Version added|1.0.0|
 |:-:|:-:|
 

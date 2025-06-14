@@ -1,9 +1,9 @@
-# Chart slice
+# Chart Slice
+
+The chart slice is used to display graphical representations of data in a PBOML document. It is functionally similar to the table slice but includes enhancements for visualization.
 
 |Version added|1.0.0|
 |:-:|:-:|
-
-The chart slice is used to display charts in a `pboml` document. It is functionally similar to the [table slice](./EN:-Table-Slice).
 
 ## List of fields
 

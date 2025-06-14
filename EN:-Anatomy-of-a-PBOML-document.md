@@ -1,4 +1,4 @@
-A PBOML document is a YAML file (UTF-8 encoded).
+A PBOML document is a YAML file encoded in UTF-8. It is designed to be both human-readable and machine-readable, making it suitable for publishing structured content.
 
 ```yaml
 pboml:
@@ -90,4 +90,4 @@ a_localized_string_object:
   fr: "French Text String"
 ```
 
-For reasons related to Canadian legislation and the role of the OPBO, the languages that will be documented here are English and French (represented by their ISO 639-1 code). However, the PBOML language would allow the use of other languages if needed.
+For reasons related to Canadian legislation and the role of the OPBO, the documented languages are English and French (ISO 639-1 codes). However, PBOML supports other languages if needed.

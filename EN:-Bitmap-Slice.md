@@ -1,9 +1,6 @@
 # Bitmap Slice
 
-|Version added|1.0.0|
-|:-:|:-:|
-
-The Bitmap Slice is used to display a bitmap image in a `pboml` document.
+The Bitmap Slice is used to display bitmap images in a PBOML document. It supports responsive images and multiple resolutions.
 
 ## List of fields
 
@@ -86,7 +83,7 @@ Many of those fields are included already in the [List of fields common to all t
 
 ### `content`
 
-The `content` field stores the main image that will be stored in the bitmap slice. To render this slice correctly the content must be an accessible link to the image that you want to pass in. Like most `content` fields, it stores the images links in a Localized String Object (see [defefe](.)).
+The `content` field stores the main image, while the `thumbnails` field provides variations for different sizes and formats. To render this slice correctly the content must be an accessible link to the image that you want to pass in. Like most `content` fields, it stores the images links in a Localized String Object (see [defefe](.)).
 
 ### `thumbnails`
 

@@ -1,4 +1,4 @@
-PBOML is used to publish certain types of reports and analyses produced by the Office of the Parliamentary Budget Officer. Although its design was strongly oriented by this rather specific use, the imperative to keep the language and related tools content agnostic is a guiding value in their development.
+PBOML is a YAML-based language designed for publishing structured reports and analyses. It is both human-readable and machine-readable, making it versatile for various use cases.
 
 The PBOML language was designed to meet simple but crucial requirements in the context of an organization producing a large quantity of specialized publications under high time and staffing constraints.
 
@@ -46,4 +46,4 @@ Due to constraints related to the absence of a team dedicated to the Web infrast
 
 Thus, the PBOML related tools (the parser, rendering engine and the content editor) are designed to be executed exclusively in a Web browser. PDF generation is possible manually or through the use of a script running on an on-demand cloud solution (e.g. AWS Lambda). 
 
-Finally, because PBOML files are essentially plain text files, they can be stored and processed seamlessly by information management software packages used in government institutions (e.g. GCdocs).
+Finally, because PBOML files are plain text, allowing seamless storage and processing with standard information management software.

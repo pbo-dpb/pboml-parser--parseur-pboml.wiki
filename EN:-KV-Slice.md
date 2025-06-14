@@ -1,5 +1,7 @@
 # Key-Value (KV) Slice
 
+The KV slice is used to represent key-value pairs in a PBOML document. It is ideal for structured data where each key is associated with a specific value.
+
 |Version added|1.0.0|
 |:-:|:-:|
 
@@ -59,6 +61,8 @@ Here is an example of KV slice containing these fields:
 ## Detailed field descriptions
 
 ### `prototype`
+
+The `prototype` field defines the structure of keys and values, while the `content` field contains the actual key-value pairs.
 
 The `prototype` field defines information related to all the keys and values in the KV slice. Thus, there are only two valid fields: `key` and `value`. Below are the descriptions for both of them.
 

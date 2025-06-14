@@ -1,9 +1,6 @@
 # Heading Slice
 
-|Version added|1.0.0|
-|:-:|:-:|
-
-The heading slice is used to represent a heading in a `pboml` document. As of version 1.0.0, unlike most other slices, the content cannot be written in markdown.
+The heading slice is used to represent headings in a PBOML document. Unlike other slices, its content cannot be written in Markdown.
 
 ## List of fields
 

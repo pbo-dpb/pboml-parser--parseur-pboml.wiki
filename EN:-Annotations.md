@@ -1,9 +1,6 @@
 # Annotations
 
-|Version added|1.0.0|
-|:-:|:-:|
-
-One of the root field of a `pboml` document is the `annotations` field. That field contains an array of Annotation Objects.
+Annotations are a key feature of PBOML documents, allowing for structured references and notes. The `annotations` field contains an array of annotation objects.
 
 ## Anatomy of an Annotation Object
 
@@ -50,14 +47,14 @@ annotations:
       fr: >-
         Secrétariat du Conseil du Trésor du Canada. [Budget supplémentaire des
         dépenses (A),
-        2023-2024](https://www.canada.ca/fr/secretariat-conseil-tresor/services/depenses-prevues/budgets-supplementaires/budget-supplementaire-depenses-a-2023-2024.html).
+        2023-2024](https://www.canada.ca/fr/secretariat-conseil-tresor/services/depenses_prevues/budgets-supplementaires/budget-supplementaire-depenses-a-2023-2024.html).
 ```
 
 ## Detailed field description
 
 ### `id`
 
-The `id` field represents a unique string that will uniquely identify the annotation so that it can be reference elsewhere in the `pboml` document. Currently this `id` will be rendered as a visible footnote anchor by the HTML renderer.
+The `id` field uniquely identifies an annotation, enabling references elsewhere in the document. While numeric IDs are common, strings, underscores, and hyphens are also supported.
 
 Even though it is customary to use incremental numbers as the id of an array of annotations, letter (case sensitive), non-incremental, underscore and hyphens could also be used (see second example below).
 

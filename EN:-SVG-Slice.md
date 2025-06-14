@@ -1,5 +1,7 @@
 # SVG Slice
 
+The SVG slice is used to embed Scalable Vector Graphics (SVG) content in a PBOML document. It is ideal for vector-based images and diagrams.
+
 |Version added|1.0.0|
 |:-:|:-:|
 
@@ -50,7 +52,7 @@ In the case of the SVG slice, this field must always be set to `svg` to allow th
 
 ### `content`
 
-This field contains the actual raw svg element as a multiline string. An invalid *svg* might create errors on the final document.
+The `content` field contains the raw SVG markup. Ensure the SVG is valid to avoid rendering issues.
 
 > :warning: When using this project's HTML renderer and editor, the svg string will be injected as is, without being escaped or filtered, in the body of the editor and the rendered PBOML Document. This could allow for cross-site scripting attacks. It is imperative that only trusted content be displayed and/or effective content security policies (CSP) be enforced by the page wrapping this project's element.
 

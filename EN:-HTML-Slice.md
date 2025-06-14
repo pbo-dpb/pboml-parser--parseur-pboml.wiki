@@ -1,9 +1,9 @@
 # HTML Slice
 
+The HTML slice allows embedding raw HTML content within a PBOML document. It is primarily intended for compatibility purposes, and other slice types are preferred when possible.
+
 |Version added|1.0.0|
 |:-:|:-:|
-
-The HTML slice is used to store raw HTML that should be rendered by a Web browser as part of the rendering of a PBOML Document. **HTML slices are for compatibility purposes only.** Any other type of slice is preferable, if possible.
 
 ## List of fields
 
