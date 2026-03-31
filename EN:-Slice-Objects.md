@@ -117,7 +117,7 @@ As of version 1.0.0, `pboml` documents currently support the following values fo
 
 ### `sources`
 
-The `souces` field is optional. It can be used to define the different sources related to the content of the markdown slice. The `sources` field contains an array of Localized String Objects. Each String Objects is represented by its supported languages (see [Supported Languages](./EN:-Supported-Languages)).
+The `sources` field is optional. It can be used to define the different sources related to the content of the markdown slice. The `sources` field contains an array of Localized String Objects. Each String Objects is represented by its supported languages (see [Supported Languages](./EN:-Supported-Languages)).
 
 #### Example - `sources` field
 
