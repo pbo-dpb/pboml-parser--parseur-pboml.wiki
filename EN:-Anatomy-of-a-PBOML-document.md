@@ -67,6 +67,7 @@ The `document` object contains the following keys:
 - **title**: a localized string object that will be used prominently as the document's title.
 - **type**: a localized string object that should describe the document's type in a verbose way. For example, *Report* or *Analysis*.
 - **copyright**: a localized string object that will be inserted in the document's footer.
+- **user_data**: a localized string object used to attach supplementary information to the document as needed.
 
 ### `slices`
 
