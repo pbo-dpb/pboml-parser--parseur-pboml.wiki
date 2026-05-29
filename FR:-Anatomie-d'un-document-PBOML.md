@@ -49,6 +49,7 @@ L'objet `document` contient les clés suivantes :
 - **title** : un objet texte localisé qui sera utilisé de manière proéminente comme titre du document.
 - **type** : un objet texte localisé qui doit décrire le type du document de manière détaillée. Par exemple, *Rapport* ou *Analyse*.
 - **copyright** : un objet texte localisé qui sera inséré dans le pied de page du document.
+- **user_data**: un object texte localisé servant à associer des informations supplémentaires au document selon les besoins.
 
 ### `slices`
 
