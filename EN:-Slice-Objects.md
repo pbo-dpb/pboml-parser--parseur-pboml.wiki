@@ -36,14 +36,14 @@ As of version 1.0.0, here is the list of common fields containing its name and i
 |:-:|:-:|:-:|:-:|
 |`type`|String|Required|Defines the type of slice
 |`id`|String|Optional|A string used to uniquely identify a slice object|
-|`sources`|Array of Localized String Object|Optional|Contains sources relevant to the content of the slice
-|`notes`|Array of Localized String Object|Optional|Contains notes relevant to the content of the slice
-|`alts`|Array of Localized String Object|Optional|Contains textual descriptions relevant to the content of the slice
+|`presentation`|String|Optional|Defines the presentation format of the slice (either blank "", `figure` or `aside`)
+|`referenced_as`|Localized String Object|Optional|Defines a slice as a string identity (i.e. `Figure 1.1`)
 |`label`|Localized String Object|Optional|Contains text that will label the slice
 |`display_label`|boolean|Optional|Decides if the text contained in the `label` field will be visible
+|`alts`|Array of Localized String Object|Optional|Contains textual descriptions relevant to the content of the slice
+|`sources`|Array of Localized String Object|Optional|Contains sources relevant to the content of the slice
+|`notes`|Array of Localized String Object|Optional|Contains notes relevant to the content of the slice
 |`readonly`|boolean|Optional|Decides the editability of the slice object through the `pboml` editor
-|`referenced_as`|Localized String Object|Optional|Defines a slice as a string identity (i.e. `Figure 1.1`)
-|`presentation`|String|Optional|Defines the presentation format of the slice (either blank "", `figure` or `aside`)
 
 #### Example - `slices` field
 
