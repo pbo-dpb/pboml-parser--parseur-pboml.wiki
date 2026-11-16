@@ -29,5 +29,15 @@ PBOML (Parliamentary Budget Office Markup Language) is a human-readable data ser
 * [HTML Slice](./EN:-HTML-Slice)
 * [KV Slice](./EN:-KV-Slice)
 
+## Developer documentation
+* [Developer Guide](./EN:-Developer-Guide): architecture, tooling, embedding
+* [Document model and parsing](./EN:-Dev-Document-Model-and-Parsing)
+* [Rendering pipeline](./EN:-Dev-Rendering-Pipeline)
+* [Editor architecture](./EN:-Dev-Editor-Architecture)
+* [Adding a new slice type](./EN:-Dev-Adding-a-Slice-Type)
+
+### Slice types (implementation)
+* [Heading](./EN:-Dev-Heading-Slice) • [Markdown](./EN:-Dev-Markdown-Slice) • [Table](./EN:-Dev-Table-Slice) • [Chart](./EN:-Dev-Chart-Slice) • [SVG](./EN:-Dev-SVG-Slice) • [Bitmap](./EN:-Dev-Bitmap-Slice) • [HTML](./EN:-Dev-HTML-Slice) • [KV list](./EN:-Dev-KV-Slice) • [LaTeX](./EN:-Dev-LaTeX-Slice)
+
 ## Cheatsheet
 * [PBOML Cheatsheet for LLMs](./EN:-PBOML_Cheatsheet.md)

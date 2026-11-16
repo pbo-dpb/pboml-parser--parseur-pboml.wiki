@@ -29,5 +29,15 @@ PBOML (Parliamentary Budget Office Markup Language) est un langage de sérialisa
 * [Tranche HTML](./FR:-HTML-Slice)
 * [Tranche KV (clé-valeur)](./FR:-KV-Slice)
 
+## Documentation pour les développeurs
+* [Guide du développeur](./FR:-Guide-du-developpeur) : architecture, outils, intégration
+* [Modèle de document et analyse](./FR:-Dev-Document-Model-and-Parsing)
+* [Chaîne de rendu](./FR:-Dev-Rendering-Pipeline)
+* [Architecture de l'éditeur](./FR:-Dev-Editor-Architecture)
+* [Ajouter un type de tranche](./FR:-Dev-Adding-a-Slice-Type)
+
+### Types de tranches (mise en œuvre)
+* [En-tête](./FR:-Dev-Heading-Slice) • [Markdown](./FR:-Dev-Markdown-Slice) • [Tableau](./FR:-Dev-Table-Slice) • [Graphique](./FR:-Dev-Chart-Slice) • [SVG](./FR:-Dev-SVG-Slice) • [Bitmap](./FR:-Dev-Bitmap-Slice) • [HTML](./FR:-Dev-HTML-Slice) • [Liste clé-valeur](./FR:-Dev-KV-Slice) • [LaTeX](./FR:-Dev-LaTeX-Slice)
+
 ## Aide-mémoire
 * [Aide-mémoire PBOML pour LLMs](./FR:-PBOML_Cheatsheet.md)
