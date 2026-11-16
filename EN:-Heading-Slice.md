@@ -32,7 +32,7 @@ slices:
 
 ### `id`
 
-The `id` field in the heading slice behaves the same as in any other slice. For more detail please refer to the [`id` field description](./EN:-Slice-Objects#id)
+The `id` field in the heading slice behaves the same as in any other slice. For more detail please refer to the [`id` field description](./EN:-Slice-Objects#list-of-fields-common-to-all-types-of-slice)
 
 ### `type`
 

@@ -32,7 +32,7 @@ slices:
 
 ### `id`
 
-Le champ `id` dans la tranche d'en-tête se comporte comme dans toute autre tranche. Pour plus de détails, voir la [description du champ `id`](./FR:-Slice-Objects#id)
+Le champ `id` dans la tranche d'en-tête se comporte comme dans toute autre tranche. Pour plus de détails, voir la [description du champ `id`](./FR:-Slice-Objects#liste-des-champs-communs-à-tous-les-types-de-tranche)
 
 ### `type`
 

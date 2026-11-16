@@ -35,7 +35,7 @@ As mentionned before, the `variables` field serve the same purpose as the `varia
 
 #### List of additional fields for the Variable Object unique to the chart slice
 
->**This table extends: [Table slice - List of valid fields for a variable object](./EN:-Table-Slice#list-of-valid-field-for-a-variable-object)**
+>**This table extends: [Table slice - List of valid fields for a variable object](./EN:-Table-Slice#list-of-valid-fields-for-a-variable-object)**
 
 |field name|type|optionality|Description|
 |:-:|:-:|:-:|:-:|
@@ -90,7 +90,7 @@ The `skip_chart` field is optional. It is described by a boolean. As of version 
 
 ### `content`
 
-The `content` field follows the same pattern as the `content` field of the table slice: its only once the variables have been defined in the variables field that the content can be added to `content`; the structure of a content object still relies entirely on the variable that were defined in the variables field (See [Table Slice](./EN:-Table-Slice#list-of-valid-field-for-a-variable-object) for more examples).
+The `content` field follows the same pattern as the `content` field of the table slice: its only once the variables have been defined in the variables field that the content can be added to `content`; the structure of a content object still relies entirely on the variable that were defined in the variables field (See [Table Slice](./EN:-Table-Slice#list-of-valid-fields-for-a-variable-object) for more examples).
 
 The content objects represent elements of the $x$ axis. it has additional fields not found in the table slice:
 

@@ -437,7 +437,7 @@ Une variable avec `type: separator` est utilisée pour insérer une ligne de sé
 
 #### `label`
 
-Le champ `label` est obligatoire pour les variables de données et est un [Objet chaîne localisée](./FR:-Anatomy-of-a-PBOML-document#note-sur-objet-chaîne-localisée).
+Le champ `label` est obligatoire pour les variables de données et est un [Objet chaîne localisée](./FR:-Anatomie-d'un-document-PBOML#note-sur-les-objets-de-texte-localisé).
 
 #### `group`
 

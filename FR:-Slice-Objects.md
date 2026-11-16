@@ -29,7 +29,7 @@ Depuis la version 1.0.0, voici la liste des champs communs avec leur nom et leur
 
 >**Les champs suivants se trouvent dans toutes les tranches à l'exception de la tranche `heading` qui n'utilise qu'un sous-ensemble. Pour plus d'explications, voir [Tranche : heading](https://github.com/pbo-dpb/pboml-parser--parseur-pboml/wiki/FR:-Heading-Slice)**
 
-> **Pour plus de détails sur l'objet chaîne localisée, voir [Note sur l'objet chaîne localisée](./FR:-Anatomie-d'un-document-PBOML#note-sur-lobjet-chaîne-localisée)**
+> **Pour plus de détails sur l'objet chaîne localisée, voir [Note sur l'objet chaîne localisée](./FR:-Anatomie-d'un-document-PBOML#note-sur-les-objets-de-texte-localisé)**
 
 |nom du champ|type|optionnalité|Description|
 |:-:|:-:|:-:|:-:|
